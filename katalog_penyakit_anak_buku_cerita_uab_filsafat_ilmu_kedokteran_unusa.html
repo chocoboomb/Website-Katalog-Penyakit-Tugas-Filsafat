@@ -1,0 +1,1981 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Penyakit Anak &amp; Buku Cerita Bergambar — UAB Filsafat Ilmu Kedokteran UNUSA</title>
+
+  <!-- Google Fonts: Fredoka (Fun Rounded Headings) & Plus Jakarta Sans (Clean Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Fredoka', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            pinky: {
+              50: '#FFF5F9',
+              100: '#FCE7F3',
+              200: '#FBCFE8',
+              300: '#F9A8D4',
+              400: '#F472B6',
+              500: '#EC4899',
+              600: '#DB2777',
+            },
+            choco: {
+              50: '#FFF8F5',
+              100: '#F7ECE6',
+              200: '#EAD5C9',
+              300: '#D4B29E',
+              500: '#8D5B4C',
+              700: '#78350F',
+              800: '#5C342B',
+              900: '#4A2C2A',
+            },
+          },
+          boxShadow: {
+            choco: '0 6px 0 #4A2C2A',
+            'choco-sm': '0 4px 0 #4A2C2A',
+            'choco-lg': '0 10px 25px -5px rgba(74, 44, 42, 0.14), 0 6px 0 #4A2C2A',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FFF8F5;
+      color: #4A2C2A;
+      background-image:
+        radial-gradient(#F9A8D4 1.25px, transparent 1.25px),
+        radial-gradient(#EAD5C9 1.25px, #FFF8F5 1.25px);
+      background-size: 36px 36px;
+      background-position: 0 0, 18px 18px;
+    }
+
+    .card-choco {
+      border: 2.5px solid #4A2C2A;
+      box-shadow: 0 6px 0 #4A2C2A;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card-choco:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 9px 0 #4A2C2A;
+    }
+
+    .btn-choco {
+      border: 2.5px solid #4A2C2A;
+      box-shadow: 0 4px 0 #4A2C2A;
+      transition: all 0.15s ease;
+    }
+
+    .btn-choco:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 5px 0 #4A2C2A;
+    }
+
+    .btn-choco:active {
+      transform: translateY(3px);
+      box-shadow: 0 1px 0 #4A2C2A;
+    }
+
+    .page-fade {
+      animation: pageFadeIn 0.35s ease-out;
+    }
+
+    @keyframes pageFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.99);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    [contenteditable="true"]:focus {
+      outline: 2.5px dashed #F472B6;
+      outline-offset: 4px;
+      border-radius: 8px;
+      background-color: rgba(252, 231, 243, 0.25);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 9px;
+      height: 9px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FFF8F5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #F472B6;
+      border-radius: 9999px;
+      border: 2px solid #FFF8F5;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #4A2C2A;
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Plus Jakarta Sans, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;border-width:0}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.-bottom-1\.5{bottom:-0.375rem}.-bottom-12{bottom:-3rem}.-bottom-14{bottom:-3.5rem}.-left-10{left:-2.5rem}.-left-12{left:-3rem}.-right-1\.5{right:-0.375rem}.-right-12{right:-3rem}.-top-12{top:-3rem}.bottom-5{bottom:1.25rem}.left-3\.5{left:0.875rem}.right-5{right:1.25rem}.top-0{top:0px}.top-1\/2{top:50%}.z-10{z-index:10}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-10{margin-bottom:2.5rem}.mb-2{margin-bottom:0.5rem}.mb-2\.5{margin-bottom:0.625rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-7{margin-bottom:1.75rem}.mb-8{margin-bottom:2rem}.mr-1{margin-right:0.25rem}.mr-1\.5{margin-right:0.375rem}.mr-2{margin-right:0.5rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.mt-7{margin-top:1.75rem}.mt-auto{margin-top:auto}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-12{height:3rem}.h-14{height:3.5rem}.h-24{height:6rem}.h-40{height:10rem}.h-44{height:11rem}.h-48{height:12rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-auto{height:auto}.h-full{height:100%}.h-3{height:0.75rem}.h-60{height:15rem}.max-h-\[90vh\]{max-height:90vh}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-12{width:3rem}.w-14{width:3.5rem}.w-24{width:6rem}.w-40{width:10rem}.w-44{width:11rem}.w-48{width:12rem}.w-6{width:1.5rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.w-3{width:0.75rem}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-5xl{max-width:64rem}.max-w-6xl{max-width:72rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.list-inside{list-style-position:inside}.list-decimal{list-style-type:decimal}.list-disc{list-style-type:disc}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-3\.5{gap:0.875rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-7{gap:1.75rem}.gap-8{gap:2rem}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.scroll-smooth{scroll-behavior:smooth}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-\[2rem\]{border-radius:2rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-t{border-top-width:1px}.border-t-2{border-top-width:2px}.border-dashed{border-style:dashed}.border-choco-100{--tw-border-opacity:1;border-color:rgb(247 236 230 / var(--tw-border-opacity, 1))}.border-choco-200{--tw-border-opacity:1;border-color:rgb(234 213 201 / var(--tw-border-opacity, 1))}.border-choco-300{--tw-border-opacity:1;border-color:rgb(212 178 158 / var(--tw-border-opacity, 1))}.border-choco-900{--tw-border-opacity:1;border-color:rgb(74 44 42 / var(--tw-border-opacity, 1))}.border-pinky-200{--tw-border-opacity:1;border-color:rgb(251 207 232 / var(--tw-border-opacity, 1))}.border-pinky-300{--tw-border-opacity:1;border-color:rgb(249 168 212 / var(--tw-border-opacity, 1))}.border-pinky-300\/40{border-color:rgb(249 168 212 / 0.4)}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.bg-choco-100{--tw-bg-opacity:1;background-color:rgb(247 236 230 / var(--tw-bg-opacity, 1))}.bg-choco-300\/30{background-color:rgb(212 178 158 / 0.3)}.bg-choco-50{--tw-bg-opacity:1;background-color:rgb(255 248 245 / var(--tw-bg-opacity, 1))}.bg-choco-50\/95{background-color:rgb(255 248 245 / 0.95)}.bg-choco-800\/90{background-color:rgb(92 52 43 / 0.9)}.bg-choco-900{--tw-bg-opacity:1;background-color:rgb(74 44 42 / var(--tw-bg-opacity, 1))}.bg-choco-900\/70{background-color:rgb(74 44 42 / 0.7)}.bg-pinky-100{--tw-bg-opacity:1;background-color:rgb(252 231 243 / var(--tw-bg-opacity, 1))}.bg-pinky-100\/80{background-color:rgb(252 231 243 / 0.8)}.bg-pinky-100\/90{background-color:rgb(252 231 243 / 0.9)}.bg-pinky-200{--tw-bg-opacity:1;background-color:rgb(251 207 232 / var(--tw-bg-opacity, 1))}.bg-pinky-300{--tw-bg-opacity:1;background-color:rgb(249 168 212 / var(--tw-bg-opacity, 1))}.bg-pinky-300\/15{background-color:rgb(249 168 212 / 0.15)}.bg-pinky-300\/40{background-color:rgb(249 168 212 / 0.4)}.bg-pinky-400{--tw-bg-opacity:1;background-color:rgb(244 114 182 / var(--tw-bg-opacity, 1))}.bg-pinky-50{--tw-bg-opacity:1;background-color:rgb(255 245 249 / var(--tw-bg-opacity, 1))}.bg-pinky-500{--tw-bg-opacity:1;background-color:rgb(236 72 153 / var(--tw-bg-opacity, 1))}.bg-pinky-500\/20{background-color:rgb(236 72 153 / 0.2)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/15{background-color:rgb(255 255 255 / 0.15)}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-white\/90{background-color:rgb(255 255 255 / 0.9)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.from-choco-50{--tw-gradient-from:#FFF8F5 var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 248 245 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-pinky-100{--tw-gradient-from:#FCE7F3 var(--tw-gradient-from-position);--tw-gradient-to:rgb(252 231 243 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-pinky-50{--tw-gradient-from:#FFF5F9 var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 245 249 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-choco-50{--tw-gradient-to:rgb(255 248 245 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #FFF8F5 var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-choco-100{--tw-gradient-to:#F7ECE6 var(--tw-gradient-to-position)}.to-pinky-200{--tw-gradient-to:#FBCFE8 var(--tw-gradient-to-position)}.to-pinky-50{--tw-gradient-to:#FFF5F9 var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-3\.5{padding:0.875rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-10{padding-bottom:2.5rem}.pb-14{padding-bottom:3.5rem}.pb-2\.5{padding-bottom:0.625rem}.pb-4{padding-bottom:1rem}.pb-5{padding-bottom:1.25rem}.pb-6{padding-bottom:1.5rem}.pl-10{padding-left:2.5rem}.pr-4{padding-right:1rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-5{padding-top:1.25rem}.pt-8{padding-top:2rem}.pt-3{padding-top:0.75rem}.text-center{text-align:center}.font-display{font-family:Fredoka, sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.text-choco-50{--tw-text-opacity:1;color:rgb(255 248 245 / var(--tw-text-opacity, 1))}.text-choco-700{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-choco-800{--tw-text-opacity:1;color:rgb(92 52 43 / var(--tw-text-opacity, 1))}.text-choco-900{--tw-text-opacity:1;color:rgb(74 44 42 / var(--tw-text-opacity, 1))}.text-pinky-100{--tw-text-opacity:1;color:rgb(252 231 243 / var(--tw-text-opacity, 1))}.text-pinky-200{--tw-text-opacity:1;color:rgb(251 207 232 / var(--tw-text-opacity, 1))}.text-pinky-200\/80{color:rgb(251 207 232 / 0.8)}.text-pinky-300{--tw-text-opacity:1;color:rgb(249 168 212 / var(--tw-text-opacity, 1))}.text-pinky-400{--tw-text-opacity:1;color:rgb(244 114 182 / var(--tw-text-opacity, 1))}.text-pinky-500{--tw-text-opacity:1;color:rgb(236 72 153 / var(--tw-text-opacity, 1))}.text-pinky-600{--tw-text-opacity:1;color:rgb(219 39 119 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-choco{--tw-shadow:0 6px 0 #4A2C2A;--tw-shadow-colored:0 6px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-choco-lg{--tw-shadow:0 10px 25px -5px rgba(74, 44, 42, 0.14), 0 6px 0 #4A2C2A;--tw-shadow-colored:0 10px 25px -5px var(--tw-shadow-color), 0 6px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.selection\:bg-pinky-300 *::selection{--tw-bg-opacity:1;background-color:rgb(249 168 212 / var(--tw-bg-opacity, 1))}.selection\:text-choco-900 *::selection{--tw-text-opacity:1;color:rgb(74 44 42 / var(--tw-text-opacity, 1))}.selection\:bg-pinky-300::selection{--tw-bg-opacity:1;background-color:rgb(249 168 212 / var(--tw-bg-opacity, 1))}.selection\:text-choco-900::selection{--tw-text-opacity:1;color:rgb(74 44 42 / var(--tw-text-opacity, 1))}.placeholder\:text-choco-500::placeholder{--tw-text-opacity:1;color:rgb(141 91 76 / var(--tw-text-opacity, 1))}.hover\:scale-110:hover{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-choco-200:hover{--tw-bg-opacity:1;background-color:rgb(234 213 201 / var(--tw-bg-opacity, 1))}.hover\:bg-choco-800:hover{--tw-bg-opacity:1;background-color:rgb(92 52 43 / var(--tw-bg-opacity, 1))}.hover\:bg-pinky-300:hover{--tw-bg-opacity:1;background-color:rgb(249 168 212 / var(--tw-bg-opacity, 1))}.hover\:bg-pinky-400:hover{--tw-bg-opacity:1;background-color:rgb(244 114 182 / var(--tw-bg-opacity, 1))}.hover\:bg-pinky-500:hover{--tw-bg-opacity:1;background-color:rgb(236 72 153 / var(--tw-bg-opacity, 1))}.hover\:bg-pinky-600:hover{--tw-bg-opacity:1;background-color:rgb(219 39 119 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/25:hover{background-color:rgb(255 255 255 / 0.25)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-pinky-400:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(244 114 182 / var(--tw-ring-opacity, 1))}.disabled\:pointer-events-none:disabled{pointer-events:none}.disabled\:opacity-40:disabled{opacity:0.4}.group:hover .group-hover\:bg-pinky-400{--tw-bg-opacity:1;background-color:rgb(244 114 182 / var(--tw-bg-opacity, 1))}.group:hover .group-hover\:text-pinky-600{--tw-text-opacity:1;color:rgb(219 39 119 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:inline-block{display:inline-block}.sm\:w-32{width:8rem}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:gap-4{gap:1rem}.sm\:self-auto{align-self:auto}.sm\:p-10{padding:2.5rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:p-9{padding:2.25rem}.sm\:p-6{padding:1.5rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-14{padding-top:3.5rem;padding-bottom:3.5rem}.sm\:pb-14{padding-bottom:3.5rem}.sm\:pt-12{padding-top:3rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xs{font-size:0.75rem;line-height:1rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:w-80{width:20rem}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-start{align-items:flex-start}.md\:items-end{align-items:flex-end}.md\:items-center{align-items:center}.md\:text-4xl{font-size:2.25rem;line-height:2.5rem}.md\:text-5xl{font-size:3rem;line-height:1}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-6{grid-column:span 6 / span 6}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:flex{display:flex}.lg\:hidden{display:none}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}</style></head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-pinky-300 selection:text-choco-900">
+
+  <!-- Hidden file input for optional custom logo upload -->
+  <input type="file" id="logo-file-input" accept="image/png,image/jpeg,image/webp,image/svg+xml" class="hidden" onchange="handleLogoUpload(event)">
+
+  <!-- =========================================================
+       1. STICKY NAVBAR & IDENTITAS INSTITUSI UNUSA
+  ========================================================== -->
+  <header class="sticky top-0 z-40 bg-choco-50/95 backdrop-blur-md border-b-2 border-choco-900">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand + Logo UNUSA -->
+      <div class="flex items-center gap-3">
+        <div class="relative group">
+          <div id="nav-logo-box" class="w-12 h-12 rounded-2xl bg-white border-2 border-choco-900 p-1 flex items-center justify-center shadow-sm overflow-hidden">
+            <!-- SVG Emblem UNUSA (9 Bintang Emas, Kubus/U Hijau-Emas, Teks UNUSA) -->
+            <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Universitas Nahdlatul Ulama Surabaya (UNUSA)">
+              <rect width="120" height="120" rx="14" fill="#FFFFFF"></rect>
+              <!-- 9 Golden Stars Arch -->
+              <g fill="#C69214">
+                <polygon points="60,6 62.4,13 69.8,13 63.8,17.3 66.1,24.3 60,20 53.9,24.3 56.2,17.3 50.2,13 57.6,13"></polygon>
+                <polygon points="41,11 42.9,16.5 48.7,16.5 44,19.9 45.8,25.4 41,22 36.2,25.4 38,19.9 33.3,16.5 39.1,16.5"></polygon>
+                <polygon points="79,11 80.9,16.5 86.7,16.5 82,19.9 83.8,25.4 79,22 74.2,25.4 76,19.9 71.3,16.5 77.1,16.5"></polygon>
+                <polygon points="25,23 26.7,27.8 31.8,27.8 27.7,30.8 29.3,35.6 25,32.6 20.7,35.6 22.3,30.8 18.2,27.8 23.3,27.8"></polygon>
+                <polygon points="95,23 96.7,27.8 101.8,27.8 97.7,30.8 99.3,35.6 95,32.6 90.7,35.6 92.3,30.8 88.2,27.8 93.3,27.8"></polygon>
+                <polygon points="15,40 16.5,44.4 21.1,44.4 17.4,47.1 18.8,51.5 15,48.8 11.2,51.5 12.6,47.1 8.9,44.4 13.5,44.4"></polygon>
+                <polygon points="105,40 106.5,44.4 111.1,44.4 107.4,47.1 108.8,51.5 105,48.8 101.2,51.5 102.6,47.1 98.9,44.4 103.5,44.4"></polygon>
+                <polygon points="13,59 14.4,63.1 18.7,63.1 15.2,65.6 16.5,69.7 13,67.2 9.5,69.7 10.8,65.6 7.3,63.1 11.6,63.1"></polygon>
+                <polygon points="107,59 108.4,63.1 112.7,63.1 109.2,65.6 110.5,69.7 107,67.2 103.5,69.7 104.8,65.6 101.3,63.1 105.6,63.1"></polygon>
+              </g>
+              <!-- Golden Cube Roof & Center Diamond -->
+              <polygon points="60,26 88,41 80,46 60,35 40,46 32,41" fill="#E69F00"></polygon>
+              <polygon points="60,40 70,45.5 60,51 50,45.5" fill="#E69F00"></polygon>
+              <!-- Green Cube U Pillars -->
+              <polygon points="32,45 41,50 41,81 57,90 57,54 60,55.8 63,54 63,90 79,81 79,50 88,45 88,86 60,101 32,86" fill="#0B6E2E"></polygon>
+              <!-- UNUSA Text -->
+              <text x="60" y="114" text-anchor="middle" fill="#0B6E2E" font-family="Georgia, serif" font-weight="700" font-size="17" letter-spacing="1">UNUSA</text>
+            </svg>
+          </div>
+          <!-- Optional mini upload button on corner -->
+          <button type="button" onclick="triggerLogoUpload()" title="Unggah file logo_unusa.png kustom (opsional)" class="absolute -bottom-1.5 -right-1.5 w-6 h-6 rounded-full bg-pinky-400 hover:bg-pinky-500 text-white border-2 border-choco-900 flex items-center justify-center text-[10px] shadow cursor-pointer transition-transform hover:scale-110">
+            <i class="fa-solid fa-camera"></i>
+          </button>
+        </div>
+
+        <a href="#top" class="group">
+          <span class="block font-display font-bold text-base sm:text-lg text-choco-900 leading-tight group-hover:text-pinky-600 transition-colors">
+            Pediatri &amp; Cerita Anak
+          </span>
+          <span class="block text-[11px] sm:text-xs font-semibold text-choco-700">
+            Universitas Nahdlatul Ulama Surabaya (UNUSA)
+          </span>
+        </a>
+      </div>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-1.5 bg-pinky-100/90 px-2.5 py-1.5 rounded-2xl border-2 border-choco-900">
+        <a href="#katalog" class="px-3 py-1.5 rounded-xl text-xs font-bold text-choco-900 hover:bg-pinky-300 transition-colors">
+          <i class="fa-solid fa-book-medical mr-1 text-pinky-600"></i>Katalog Penyakit
+        </a>
+        <a href="#cerita" class="px-3 py-1.5 rounded-xl text-xs font-bold text-choco-900 hover:bg-pinky-300 transition-colors">
+          <i class="fa-solid fa-book-open-reader mr-1 text-pinky-600"></i>Buku Cerita
+        </a>
+        <a href="#pustaka" class="px-3 py-1.5 rounded-xl text-xs font-bold text-choco-900 hover:bg-pinky-300 transition-colors">
+          <i class="fa-solid fa-bookmark mr-1 text-pinky-600"></i>Daftar Pustaka
+        </a>
+        <a href="#karier" class="px-3 py-1.5 rounded-xl text-xs font-bold text-choco-900 hover:bg-pinky-300 transition-colors">
+          <i class="fa-solid fa-user-doctor mr-1 text-pinky-600"></i>Rencana Karier
+        </a>
+        <a href="#biodata" class="px-3 py-1.5 rounded-xl text-xs font-bold text-choco-900 hover:bg-pinky-300 transition-colors">
+          <i class="fa-solid fa-id-card mr-1 text-pinky-600"></i>Biodata Penulis
+        </a>
+      </nav>
+
+      <!-- Utility Action: Google Sites Embed Button -->
+      <div class="flex items-center gap-2">
+        <button type="button" onclick="openEmbedModal()" class="btn-choco bg-pinky-300 hover:bg-pinky-400 text-choco-900 font-display font-semibold text-xs sm:text-sm px-3.5 py-2 rounded-xl flex items-center gap-2 cursor-pointer">
+          <i class="fa-solid fa-code"></i>
+          <span>Salin Kode Embed Google Sites</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Quick Navigation Bar -->
+    <div class="flex lg:hidden items-center gap-1.5 overflow-x-auto px-4 py-2 bg-pinky-100/80 border-t border-choco-200 text-xs font-bold whitespace-nowrap">
+      <a href="#katalog" class="px-3 py-1 rounded-full bg-white border border-choco-900 text-choco-900">Katalog Penyakit</a>
+      <a href="#cerita" class="px-3 py-1 rounded-full bg-white border border-choco-900 text-choco-900">Buku Cerita</a>
+      <a href="#pustaka" class="px-3 py-1 rounded-full bg-white border border-choco-900 text-choco-900">Daftar Pustaka</a>
+      <a href="#karier" class="px-3 py-1 rounded-full bg-white border border-choco-900 text-choco-900">Rencana Karier</a>
+      <a href="#biodata" class="px-3 py-1 rounded-full bg-white border border-choco-900 text-choco-900">Biodata Penulis</a>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       HERO SECTION (FUN PINK CHOCO + UNUSA IDENTITY)
+  ========================================================== -->
+  <section id="top" class="pt-8 pb-10 sm:pt-12 sm:pb-14 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="bg-gradient-to-br from-pinky-100 via-choco-50 to-pinky-200 rounded-[2rem] p-6 sm:p-10 card-choco relative overflow-hidden">
+        <!-- Decorative Choco & Pink Bubbles -->
+        <div class="absolute -top-12 -right-12 w-48 h-48 rounded-full bg-pinky-300/40 pointer-events-none"></div>
+        <div class="absolute -bottom-14 -left-10 w-44 h-44 rounded-full bg-choco-300/30 pointer-events-none"></div>
+
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <!-- Left Text Content -->
+          <div class="lg:col-span-7 space-y-5">
+            <!-- Institutional Badge + Logo UNUSA -->
+            <div class="inline-flex flex-wrap items-center gap-3.5 bg-white/95 border-2 border-choco-900 rounded-2xl px-4 py-2.5 shadow-sm">
+              <div class="relative group">
+                <div id="hero-logo-box" class="w-14 h-14 rounded-xl bg-white p-1 border border-choco-300 flex items-center justify-center overflow-hidden shrink-0">
+                  <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo UNUSA">
+                    <rect width="120" height="120" rx="14" fill="#FFFFFF"></rect>
+                    <g fill="#C69214">
+                      <polygon points="60,6 62.4,13 69.8,13 63.8,17.3 66.1,24.3 60,20 53.9,24.3 56.2,17.3 50.2,13 57.6,13"></polygon>
+                      <polygon points="41,11 42.9,16.5 48.7,16.5 44,19.9 45.8,25.4 41,22 36.2,25.4 38,19.9 33.3,16.5 39.1,16.5"></polygon>
+                      <polygon points="79,11 80.9,16.5 86.7,16.5 82,19.9 83.8,25.4 79,22 74.2,25.4 76,19.9 71.3,16.5 77.1,16.5"></polygon>
+                      <polygon points="25,23 26.7,27.8 31.8,27.8 27.7,30.8 29.3,35.6 25,32.6 20.7,35.6 22.3,30.8 18.2,27.8 23.3,27.8"></polygon>
+                      <polygon points="95,23 96.7,27.8 101.8,27.8 97.7,30.8 99.3,35.6 95,32.6 90.7,35.6 92.3,30.8 88.2,27.8 93.3,27.8"></polygon>
+                      <polygon points="15,40 16.5,44.4 21.1,44.4 17.4,47.1 18.8,51.5 15,48.8 11.2,51.5 12.6,47.1 8.9,44.4 13.5,44.4"></polygon>
+                      <polygon points="105,40 106.5,44.4 111.1,44.4 107.4,47.1 108.8,51.5 105,48.8 101.2,51.5 102.6,47.1 98.9,44.4 103.5,44.4"></polygon>
+                      <polygon points="13,59 14.4,63.1 18.7,63.1 15.2,65.6 16.5,69.7 13,67.2 9.5,69.7 10.8,65.6 7.3,63.1 11.6,63.1"></polygon>
+                      <polygon points="107,59 108.4,63.1 112.7,63.1 109.2,65.6 110.5,69.7 107,67.2 103.5,69.7 104.8,65.6 101.3,63.1 105.6,63.1"></polygon>
+                    </g>
+                    <polygon points="60,26 88,41 80,46 60,35 40,46 32,41" fill="#E69F00"></polygon>
+                    <polygon points="60,40 70,45.5 60,51 50,45.5" fill="#E69F00"></polygon>
+                    <polygon points="32,45 41,50 41,81 57,90 57,54 60,55.8 63,54 63,90 79,81 79,50 88,45 88,86 60,101 32,86" fill="#0B6E2E"></polygon>
+                    <text x="60" y="114" text-anchor="middle" fill="#0B6E2E" font-family="Georgia, serif" font-weight="700" font-size="17" letter-spacing="1">UNUSA</text>
+                  </svg>
+                </div>
+                <button type="button" onclick="triggerLogoUpload()" title="Ganti dengan file logo_unusa.png dari perangkat Anda" class="absolute -bottom-1.5 -right-1.5 px-1.5 py-0.5 rounded-full bg-choco-900 hover:bg-pinky-600 text-white text-[9px] font-bold shadow cursor-pointer">
+                  <i class="fa-solid fa-upload"></i>
+                </button>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-pinky-600">Universitas Nahdlatul Ulama Surabaya</p>
+                <p class="text-xs sm:text-sm font-bold text-choco-900">Fakultas Kedokteran • UAB Filsafat Ilmu Kedokteran</p>
+              </div>
+            </div>
+
+            <h1 class="font-display font-bold text-3xl sm:text-4xl md:text-5xl text-choco-900 leading-tight">
+              Katalog Penyakit Anak &amp; Buku Cerita Bergambar — <span class="text-pinky-600">UAB Filsafat Ilmu Kedokteran</span>
+            </h1>
+
+            <p class="text-choco-800 text-sm sm:text-base leading-relaxed max-w-2xl">
+              Media edukasi kesehatan pediatri berbasis bukti ilmiah yang memadukan <strong>Katalog Penyakit Anak</strong>, <strong>Buku Cerita Bergambar Interaktif</strong>, <strong>Daftar Pustaka Terstruktur</strong>, serta <strong>Refleksi Kritis Rencana Karier Dokter Spesialis Anak (Sp.A)</strong>.
+            </p>
+
+            <div class="flex flex-wrap gap-3 pt-1">
+              <a href="#katalog" class="btn-choco bg-choco-900 hover:bg-choco-800 text-pinky-100 font-display font-semibold text-sm sm:text-base px-5 py-3 rounded-2xl inline-flex items-center gap-2">
+                <i class="fa-solid fa-stethoscope text-pinky-300"></i>
+                <span>Jelajahi Katalog Penyakit</span>
+              </a>
+              <a href="#cerita" class="btn-choco bg-pinky-400 hover:bg-pinky-500 text-white font-display font-semibold text-sm sm:text-base px-5 py-3 rounded-2xl inline-flex items-center gap-2">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <span>Baca Buku Cerita Anak</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Cute Choco & Pink Pediatric Illustration Card -->
+          <div class="lg:col-span-5">
+            <div class="bg-white/95 rounded-3xl p-5 border-2 border-choco-900 shadow-choco">
+              <svg viewBox="0 0 360 250" class="w-full h-auto rounded-2xl bg-pinky-50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi Dokter Anak dan Edukasi Kesehatan">
+                <!-- Background Soft Shapes -->
+                <circle cx="65" cy="55" r="38" fill="#FCE7F3"></circle>
+                <circle cx="300" cy="195" r="46" fill="#F7ECE6"></circle>
+                <rect x="26" y="198" width="308" height="28" rx="14" fill="#FBCFE8"></rect>
+
+                <!-- Friendly Choco Bear Pediatric Companion -->
+                <circle cx="110" cy="122" r="34" fill="#78350F" stroke="#4A2C2A" stroke-width="3"></circle>
+                <circle cx="84" cy="96" r="12" fill="#78350F" stroke="#4A2C2A" stroke-width="3"></circle>
+                <circle cx="136" cy="96" r="12" fill="#78350F" stroke="#4A2C2A" stroke-width="3"></circle>
+                <circle cx="84" cy="96" r="6" fill="#F9A8D4"></circle>
+                <circle cx="136" cy="96" r="6" fill="#F9A8D4"></circle>
+                <ellipse cx="110" cy="130" rx="14" ry="10" fill="#FFF8F5"></ellipse>
+                <circle cx="110" cy="126" r="4" fill="#4A2C2A"></circle>
+                <path d="M103 133 Q110 139 117 133" stroke="#4A2C2A" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+                <circle cx="98" cy="117" r="3.5" fill="#4A2C2A"></circle>
+                <circle cx="122" cy="117" r="3.5" fill="#4A2C2A"></circle>
+                <circle cx="91" cy="125" r="4.5" fill="#F472B6" opacity="0.7"></circle>
+                <circle cx="129" cy="125" r="4.5" fill="#F472B6" opacity="0.7"></circle>
+                <!-- Doctor Coat on Choco Bear -->
+                <path d="M76 198 C76 164, 144 164, 144 198 Z" fill="#FFFFFF" stroke="#4A2C2A" stroke-width="3"></path>
+                <path d="M98 166 L110 186 L122 166" fill="#F9A8D4" stroke="#4A2C2A" stroke-width="2"></path>
+                <circle cx="110" cy="191" r="3" fill="#EC4899"></circle>
+
+                <!-- Happy Child Character -->
+                <circle cx="242" cy="118" r="32" fill="#FFE0B2" stroke="#4A2C2A" stroke-width="3"></circle>
+                <path d="M210 112 C214 78, 270 78, 274 112 C262 96, 222 96, 210 112 Z" fill="#4A2C2A"></path>
+                <circle cx="231" cy="116" r="3.2" fill="#4A2C2A"></circle>
+                <circle cx="253" cy="116" r="3.2" fill="#4A2C2A"></circle>
+                <path d="M233 128 Q242 137 251 128" stroke="#4A2C2A" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+                <circle cx="223" cy="124" r="4" fill="#F472B6" opacity="0.7"></circle>
+                <circle cx="261" cy="124" r="4" fill="#F472B6" opacity="0.7"></circle>
+                <!-- Pink Sweater -->
+                <path d="M208 198 C208 162, 276 162, 276 198 Z" fill="#F472B6" stroke="#4A2C2A" stroke-width="3"></path>
+                <!-- Heart & Medical Cross Floating Badge -->
+                <rect x="155" y="42" width="52" height="42" rx="14" fill="#FFFFFF" stroke="#4A2C2A" stroke-width="2.5"></rect>
+                <rect x="176" y="51" width="10" height="24" rx="3" fill="#EC4899"></rect>
+                <rect x="169" y="58" width="24" height="10" rx="3" fill="#EC4899"></rect>
+              </svg>
+              <div class="mt-3 flex items-center justify-between text-xs font-bold text-choco-800 px-1">
+                <span><i class="fa-solid fa-heart text-pinky-500 mr-1"></i>Edukasi Ramah Anak</span>
+                <span class="bg-pinky-100 text-pinky-600 px-2.5 py-1 rounded-full border border-pinky-300">Evidence-Based</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       2. KATALOG PENYAKIT ANAK (INTERAKTIF & LENGKAP)
+  ========================================================== -->
+  <section id="katalog" class="py-10 sm:py-14 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="inline-block bg-pinky-200 text-choco-900 font-display font-semibold text-xs uppercase tracking-wider px-3.5 py-1 rounded-full border border-choco-900 mb-2">
+            Bagian 01 • Katalog Penyakit Anak
+          </span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl md:text-4xl text-choco-900">
+            Katalog Penyakit pada Anak
+          </h2>
+          <p class="text-choco-800 text-sm sm:text-base mt-1">
+            Klik kartu penyakit atau tombol <strong>Lihat Detail Lengkap</strong> untuk membaca deskripsi, gejala &amp; tanda bahaya, pencegahan, tatalaksana medis, serta sumber referensi.
+          </p>
+        </div>
+
+        <!-- Search Input -->
+        <div class="w-full md:w-80">
+          <label for="search-disease" class="sr-only">Cari penyakit anak</label>
+          <div class="relative">
+            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-choco-700 text-sm"></i>
+            <input type="text" id="search-disease" oninput="filterDiseases()" placeholder="Cari DBD, diare, pneumonia, campak..." class="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-white border-2 border-choco-900 text-sm text-choco-900 placeholder:text-choco-500 focus:outline-none focus:ring-2 focus:ring-pinky-400">
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="flex flex-wrap gap-2 mb-7" role="tablist" aria-label="Filter Kategori Penyakit">
+        <button type="button" onclick="setCategory('Semua', this)" class="cat-btn active btn-choco bg-choco-900 text-pinky-100 font-display font-semibold text-xs sm:text-sm px-4 py-2 rounded-full cursor-pointer">
+          Semua Penyakit (4)
+        </button>
+        <button type="button" onclick="setCategory('Infeksi Virus', this)" class="cat-btn btn-choco bg-white text-choco-900 font-display font-semibold text-xs sm:text-sm px-4 py-2 rounded-full cursor-pointer">
+          <i class="fa-solid fa-virus text-pinky-500 mr-1"></i>Infeksi Virus
+        </button>
+        <button type="button" onclick="setCategory('Saluran Napas', this)" class="cat-btn btn-choco bg-white text-choco-900 font-display font-semibold text-xs sm:text-sm px-4 py-2 rounded-full cursor-pointer">
+          <i class="fa-solid fa-lungs text-pinky-500 mr-1"></i>Saluran Napas
+        </button>
+        <button type="button" onclick="setCategory('Pencernaan', this)" class="cat-btn btn-choco bg-white text-choco-900 font-display font-semibold text-xs sm:text-sm px-4 py-2 rounded-full cursor-pointer">
+          <i class="fa-solid fa-droplet text-pinky-500 mr-1"></i>Pencernaan
+        </button>
+      </div>
+
+      <!-- Disease Cards Grid -->
+      <div id="disease-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article onclick="openDiseaseModal('dbd')" class="bg-white rounded-3xl p-5 sm:p-6 card-choco cursor-pointer flex flex-col justify-between group">
+          <div>
+            <div class="mb-4 overflow-hidden rounded-2xl border-2 border-choco-900">
+              
+          <svg viewBox="0 0 280 170" class="w-full h-40 rounded-xl bg-pinky-50" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="55" cy="42" r="24" fill="#FBCFE8" opacity="0.7"></circle>
+            <circle cx="235" cy="130" r="28" fill="#EAD5C9" opacity="0.7"></circle>
+            <!-- Cute Aedes Mosquito Illustration -->
+            <ellipse cx="140" cy="88" rx="28" ry="12" fill="#4A2C2A"></ellipse>
+            <path d="M126 78 L126 98 M136 76 L136 100 M146 76 L146 100 M156 78 L156 98" stroke="#FFFFFF" stroke-width="2.5"></path>
+            <circle cx="107" cy="86" r="10" fill="#78350F" stroke="#4A2C2A" stroke-width="2"></circle>
+            <circle cx="104" cy="83" r="3" fill="#FFFFFF"></circle>
+            <circle cx="104" cy="83" r="1.5" fill="#4A2C2A"></circle>
+            <line x1="97" y1="88" x2="76" y2="94" stroke="#4A2C2A" stroke-width="2.5" stroke-linecap="round"></line>
+            <!-- Wings -->
+            <ellipse cx="142" cy="64" rx="22" ry="10" transform="rotate(-18 142 64)" fill="#F9A8D4" stroke="#4A2C2A" stroke-width="2" opacity="0.9"></ellipse>
+            <ellipse cx="152" cy="68" rx="20" ry="9" transform="rotate(-6 152 68)" fill="#FCE7F3" stroke="#4A2C2A" stroke-width="2" opacity="0.9"></ellipse>
+            <!-- Striped Legs -->
+            <path d="M124 98 L108 124 L96 130" stroke="#4A2C2A" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+            <path d="M140 100 L140 128 L130 138" stroke="#4A2C2A" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+            <path d="M156 98 L174 124 L188 130" stroke="#4A2C2A" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+            <!-- Shield Badge -->
+            <rect x="195" y="24" width="62" height="30" rx="12" fill="#EC4899" stroke="#4A2C2A" stroke-width="2"></rect>
+            <text x="226" y="43" text-anchor="middle" fill="#FFFFFF" font-family="Fredoka, sans-serif" font-weight="700" font-size="12">3M Plus</text>
+          </svg>
+        
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+              <span class="text-xs font-bold px-3 py-1 rounded-full border bg-pinky-100 text-pinky-600 border-pinky-300">
+                Infeksi Virus
+              </span>
+              <span class="text-xs font-semibold text-choco-700">
+                <i class="fa-solid fa-file-medical text-pinky-500 mr-1"></i>7 Poin Lengkap
+              </span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-choco-900 group-hover:text-pinky-600 transition-colors mb-2">
+              Demam Berdarah Dengue (DBD) pada Anak
+            </h3>
+            <p class="text-sm text-choco-800 leading-relaxed mb-4">
+              Infeksi virus dengue yang ditularkan melalui gigitan nyamuk Aedes aegypti dengan risiko demam tinggi mendadak dan kebocoran plasma.
+            </p>
+          </div>
+
+          <div class="pt-3 border-t border-choco-100 flex items-center justify-between">
+            <span class="text-xs font-semibold text-choco-700">Gejala • Pencegahan • Terapi • Referensi</span>
+            <button type="button" onclick="event.stopPropagation(); openDiseaseModal('dbd')" class="btn-choco bg-pinky-300 group-hover:bg-pinky-400 text-choco-900 font-display font-semibold text-xs px-3.5 py-2 rounded-xl inline-flex items-center gap-1.5 cursor-pointer">
+              <span>Lihat Detail Lengkap</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+      
+        <article onclick="openDiseaseModal('diare')" class="bg-white rounded-3xl p-5 sm:p-6 card-choco cursor-pointer flex flex-col justify-between group">
+          <div>
+            <div class="mb-4 overflow-hidden rounded-2xl border-2 border-choco-900">
+              
+          <svg viewBox="0 0 280 170" class="w-full h-40 rounded-xl bg-choco-50" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="64" cy="128" r="24" fill="#FCE7F3"></circle>
+            <circle cx="222" cy="40" r="22" fill="#FBCFE8" opacity="0.7"></circle>
+            <!-- Oralit Glass & Water Droplet -->
+            <path d="M98 48 L108 132 C109 138, 114 142, 120 142 L152 142 C158 142, 163 138, 164 132 L174 48 Z" fill="#FFFFFF" stroke="#4A2C2A" stroke-width="3"></path>
+            <path d="M103 82 L169 82 L163 132 C162 136, 158 139, 152 139 L120 139 C114 139, 110 136, 109 132 Z" fill="#93C5FD" opacity="0.8"></path>
+            <path d="M150 28 L136 105" stroke="#EC4899" stroke-width="5" stroke-linecap="round"></path>
+            <!-- Cute Smile on Glass -->
+            <circle cx="127" cy="108" r="2.8" fill="#4A2C2A"></circle>
+            <circle cx="145" cy="108" r="2.8" fill="#4A2C2A"></circle>
+            <path d="M131 116 Q136 121 141 116" stroke="#4A2C2A" stroke-width="2.2" fill="none" stroke-linecap="round"></path>
+            <!-- Zink + Oralit Badge -->
+            <rect x="184" y="84" width="74" height="34" rx="14" fill="#78350F" stroke="#4A2C2A" stroke-width="2.5"></rect>
+            <text x="221" y="105" text-anchor="middle" fill="#FCE7F3" font-family="Fredoka, sans-serif" font-weight="700" font-size="12">Oralit + Zink</text>
+          </svg>
+        
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+              <span class="text-xs font-bold px-3 py-1 rounded-full border bg-choco-100 text-choco-900 border-choco-300">
+                Pencernaan
+              </span>
+              <span class="text-xs font-semibold text-choco-700">
+                <i class="fa-solid fa-file-medical text-pinky-500 mr-1"></i>7 Poin Lengkap
+              </span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-choco-900 group-hover:text-pinky-600 transition-colors mb-2">
+              Diare Akut &amp; Dehidrasi pada Anak
+            </h3>
+            <p class="text-sm text-choco-800 leading-relaxed mb-4">
+              Peningkatan frekuensi buang air besar cair (&gt;3 kali/hari) selama &lt;14 hari yang berisiko memicu dehidrasi pada anak.
+            </p>
+          </div>
+
+          <div class="pt-3 border-t border-choco-100 flex items-center justify-between">
+            <span class="text-xs font-semibold text-choco-700">Gejala • Pencegahan • Terapi • Referensi</span>
+            <button type="button" onclick="event.stopPropagation(); openDiseaseModal('diare')" class="btn-choco bg-pinky-300 group-hover:bg-pinky-400 text-choco-900 font-display font-semibold text-xs px-3.5 py-2 rounded-xl inline-flex items-center gap-1.5 cursor-pointer">
+              <span>Lihat Detail Lengkap</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+      
+        <article onclick="openDiseaseModal('pneumonia')" class="bg-white rounded-3xl p-5 sm:p-6 card-choco cursor-pointer flex flex-col justify-between group">
+          <div>
+            <div class="mb-4 overflow-hidden rounded-2xl border-2 border-choco-900">
+              
+          <svg viewBox="0 0 280 170" class="w-full h-40 rounded-xl bg-pinky-50" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="52" cy="40" r="22" fill="#EAD5C9" opacity="0.7"></circle>
+            <circle cx="228" cy="128" r="26" fill="#FBCFE8" opacity="0.7"></circle>
+            <!-- Trachea -->
+            <rect x="133" y="24" width="14" height="44" rx="6" fill="#F9A8D4" stroke="#4A2C2A" stroke-width="2.5"></rect>
+            <path d="M133 36 L147 36 M133 46 L147 46 M133 56 L147 56" stroke="#4A2C2A" stroke-width="2"></path>
+            <!-- Left & Right Healthy Lungs -->
+            <path d="M134 62 C104 62, 82 92, 86 130 C88 144, 108 146, 126 138 C134 134, 136 116, 136 66 Z" fill="#F472B6" stroke="#4A2C2A" stroke-width="3"></path>
+            <path d="M146 62 C176 62, 198 92, 194 130 C192 144, 172 146, 154 138 C146 134, 144 116, 144 66 Z" fill="#F472B6" stroke="#4A2C2A" stroke-width="3"></path>
+            <!-- Bronchi Branches -->
+            <path d="M126 84 L106 102 M116 94 L108 118" stroke="#FFF8F5" stroke-width="3" stroke-linecap="round"></path>
+            <path d="M154 84 L174 102 M164 94 L172 118" stroke="#FFF8F5" stroke-width="3" stroke-linecap="round"></path>
+            <!-- PCV Vaccine Badge -->
+            <rect x="188" y="24" width="72" height="32" rx="14" fill="#4A2C2A"></rect>
+            <text x="224" y="44" text-anchor="middle" fill="#FBCFE8" font-family="Fredoka, sans-serif" font-weight="700" font-size="12">Vaksin PCV</text>
+          </svg>
+        
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+              <span class="text-xs font-bold px-3 py-1 rounded-full border bg-pinky-100 text-pinky-600 border-pinky-300">
+                Saluran Napas
+              </span>
+              <span class="text-xs font-semibold text-choco-700">
+                <i class="fa-solid fa-file-medical text-pinky-500 mr-1"></i>7 Poin Lengkap
+              </span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-choco-900 group-hover:text-pinky-600 transition-colors mb-2">
+              Pneumonia pada Anak
+            </h3>
+            <p class="text-sm text-choco-800 leading-relaxed mb-4">
+              Infeksi akut pada jaringan paru (alveoli) oleh bakteri atau virus yang menyebabkan batuk, demam, dan napas cepat.
+            </p>
+          </div>
+
+          <div class="pt-3 border-t border-choco-100 flex items-center justify-between">
+            <span class="text-xs font-semibold text-choco-700">Gejala • Pencegahan • Terapi • Referensi</span>
+            <button type="button" onclick="event.stopPropagation(); openDiseaseModal('pneumonia')" class="btn-choco bg-pinky-300 group-hover:bg-pinky-400 text-choco-900 font-display font-semibold text-xs px-3.5 py-2 rounded-xl inline-flex items-center gap-1.5 cursor-pointer">
+              <span>Lihat Detail Lengkap</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+      
+        <article onclick="openDiseaseModal('campak')" class="bg-white rounded-3xl p-5 sm:p-6 card-choco cursor-pointer flex flex-col justify-between group">
+          <div>
+            <div class="mb-4 overflow-hidden rounded-2xl border-2 border-choco-900">
+              
+          <svg viewBox="0 0 280 170" class="w-full h-40 rounded-xl bg-choco-50" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="62" cy="44" r="20" fill="#FCE7F3"></circle>
+            <circle cx="224" cy="130" r="24" fill="#FBCFE8" opacity="0.6"></circle>
+            <!-- Cute Child Portrait with Mild Rash & Vitamin A Shield -->
+            <circle cx="118" cy="86" r="34" fill="#FFE0B2" stroke="#4A2C2A" stroke-width="2.8"></circle>
+            <path d="M85 80 C90 48, 146 48, 151 80 C138 66, 98 66, 85 80 Z" fill="#4A2C2A"></path>
+            <circle cx="106" cy="84" r="3" fill="#4A2C2A"></circle>
+            <circle cx="130" cy="84" r="3" fill="#4A2C2A"></circle>
+            <path d="M110 98 Q118 104 126 98" stroke="#4A2C2A" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+            <!-- Gentle Rash Dots -->
+            <circle cx="98" cy="94" r="2.5" fill="#EC4899"></circle>
+            <circle cx="138" cy="93" r="2.5" fill="#EC4899"></circle>
+            <circle cx="102" cy="102" r="2" fill="#F472B6"></circle>
+            <circle cx="134" cy="102" r="2" fill="#F472B6"></circle>
+            <!-- Vitamin A Capsule Badge -->
+            <rect x="172" y="44" width="74" height="34" rx="17" fill="#EC4899" stroke="#4A2C2A" stroke-width="2.5"></rect>
+            <text x="209" y="65" text-anchor="middle" fill="#FFFFFF" font-family="Fredoka, sans-serif" font-weight="700" font-size="12">Vitamin A</text>
+            <!-- MR Vaccine Badge -->
+            <rect x="172" y="92" width="74" height="34" rx="14" fill="#78350F" stroke="#4A2C2A" stroke-width="2.5"></rect>
+            <text x="209" y="113" text-anchor="middle" fill="#FCE7F3" font-family="Fredoka, sans-serif" font-weight="700" font-size="12">Imunisasi MR</text>
+          </svg>
+        
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+              <span class="text-xs font-bold px-3 py-1 rounded-full border bg-choco-100 text-choco-900 border-choco-300">
+                Infeksi Virus
+              </span>
+              <span class="text-xs font-semibold text-choco-700">
+                <i class="fa-solid fa-file-medical text-pinky-500 mr-1"></i>7 Poin Lengkap
+              </span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-choco-900 group-hover:text-pinky-600 transition-colors mb-2">
+              Campak (Morbili / Rubeola) pada Anak
+            </h3>
+            <p class="text-sm text-choco-800 leading-relaxed mb-4">
+              Infeksi virus paramyxovirus yang sangat menular dengan gejala khas demam tinggi, 3C (batuk, pilek, mata merah), dan ruam kulit.
+            </p>
+          </div>
+
+          <div class="pt-3 border-t border-choco-100 flex items-center justify-between">
+            <span class="text-xs font-semibold text-choco-700">Gejala • Pencegahan • Terapi • Referensi</span>
+            <button type="button" onclick="event.stopPropagation(); openDiseaseModal('campak')" class="btn-choco bg-pinky-300 group-hover:bg-pinky-400 text-choco-900 font-display font-semibold text-xs px-3.5 py-2 rounded-xl inline-flex items-center gap-1.5 cursor-pointer">
+              <span>Lihat Detail Lengkap</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- Empty State -->
+      <div id="empty-disease-state" class="hidden text-center py-12 bg-white rounded-3xl card-choco">
+        <i class="fa-solid fa-face-sad-tear text-4xl text-pinky-400 mb-3"></i>
+        <p class="font-display font-bold text-lg text-choco-900">Penyakit tidak ditemukan</p>
+        <p class="text-sm text-choco-700 mt-1">Coba gunakan kata kunci lain atau pilih filter "Semua Penyakit".</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. BUKU CERITA BERGAMBAR INTERAKTIF (6 HALAMAN)
+  ========================================================== -->
+  <section id="cerita" class="py-10 sm:py-14 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span class="inline-block bg-choco-900 text-pinky-200 font-display font-semibold text-xs uppercase tracking-wider px-3.5 py-1 rounded-full mb-2">
+          Bagian 02 • Buku Cerita Bergambar Interaktif
+        </span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl md:text-4xl text-choco-900">
+          Petualangan Raka &amp; Choco Melawan Nyamuk Loreng Nakal
+        </h2>
+        <p class="text-choco-800 text-sm sm:text-base mt-2">
+          Cerita edukatif 6 halaman untuk membantu anak dan orang tua memahami pencegahan Demam Berdarah Dengue (3M Plus) dan mengenali gejala demam sejak dini.
+        </p>
+      </div>
+
+      <!-- Interactive Storybook Flipbook Container -->
+      <div class="bg-white rounded-[2rem] p-5 sm:p-8 card-choco">
+        <!-- Top Story Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-6 border-b-2 border-dashed border-choco-200">
+          <div class="flex items-center gap-2">
+            <span class="w-8 h-8 rounded-full bg-pinky-400 text-white font-display font-bold text-sm flex items-center justify-center border-2 border-choco-900">
+              <i class="fa-solid fa-book-open"></i>
+            </span>
+            <span id="story-chapter-label" class="font-display font-bold text-sm sm:text-base text-choco-900">Halaman 1 dari 6 • Awal Petualangan</span>
+          </div>
+
+          <!-- Page Indicator Dots -->
+          <div id="story-dots" class="flex items-center gap-2" aria-label="Navigasi Halaman Buku Cerita">
+        <button type="button" onclick="goToStoryPage(0)" aria-label="Buka halaman cerita 1" class="h-3 rounded-full transition-all cursor-pointer border border-choco-900 w-7 bg-pinky-500"></button>
+      
+        <button type="button" onclick="goToStoryPage(1)" aria-label="Buka halaman cerita 2" class="h-3 rounded-full transition-all cursor-pointer border border-choco-900 w-3 bg-pinky-200 hover:bg-pinky-300"></button>
+      
+        <button type="button" onclick="goToStoryPage(2)" aria-label="Buka halaman cerita 3" class="h-3 rounded-full transition-all cursor-pointer border border-choco-900 w-3 bg-pinky-200 hover:bg-pinky-300"></button>
+      
+        <button type="button" onclick="goToStoryPage(3)" aria-label="Buka halaman cerita 4" class="h-3 rounded-full transition-all cursor-pointer border border-choco-900 w-3 bg-pinky-200 hover:bg-pinky-300"></button>
+      
+        <button type="button" onclick="goToStoryPage(4)" aria-label="Buka halaman cerita 5" class="h-3 rounded-full transition-all cursor-pointer border border-choco-900 w-3 bg-pinky-200 hover:bg-pinky-300"></button>
+      
+        <button type="button" onclick="goToStoryPage(5)" aria-label="Buka halaman cerita 6" class="h-3 rounded-full transition-all cursor-pointer border border-choco-900 w-3 bg-pinky-200 hover:bg-pinky-300"></button>
+      </div>
+        </div>
+
+        <!-- Story Spread Content -->
+        <div id="story-spread" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center page-fade">
+          <!-- Left: Colorful Pink Choco SVG Illustration -->
+          <div class="lg:col-span-6">
+            <div id="story-illustration" class="rounded-3xl bg-gradient-to-br from-pinky-50 to-choco-100 border-2 border-choco-900 p-4 flex items-center justify-center shadow-inner">
+          <svg viewBox="0 0 340 240" class="w-full h-60" xmlns="http://www.w3.org/2000/svg">
+            <rect width="340" height="240" rx="20" fill="#FFF8F5"></rect>
+            <circle cx="285" cy="48" r="24" fill="#FDE68A"></circle>
+            <rect x="0" y="176" width="340" height="64" rx="12" fill="#FBCFE8"></rect>
+            <!-- Child Raka -->
+            <circle cx="122" cy="108" r="28" fill="#FFE0B2" stroke="#4A2C2A" stroke-width="3"></circle>
+            <path d="M94 102 C98 74, 146 74, 150 102 C138 88, 106 88, 94 102 Z" fill="#4A2C2A"></path>
+            <circle cx="112" cy="107" r="3" fill="#4A2C2A"></circle>
+            <circle cx="132" cy="107" r="3" fill="#4A2C2A"></circle>
+            <path d="M114 118 Q122 125 130 118" stroke="#4A2C2A" stroke-width="2.5" fill="none" stroke-linecap="round"></path>
+            <rect x="98" y="136" width="48" height="44" rx="14" fill="#F472B6" stroke="#4A2C2A" stroke-width="3"></rect>
+            <!-- Choco Bear -->
+            <circle cx="216" cy="122" r="24" fill="#78350F" stroke="#4A2C2A" stroke-width="3"></circle>
+            <circle cx="198" cy="103" r="9" fill="#78350F" stroke="#4A2C2A" stroke-width="2.5"></circle>
+            <circle cx="234" cy="103" r="9" fill="#78350F" stroke="#4A2C2A" stroke-width="2.5"></circle>
+            <ellipse cx="216" cy="128" rx="10" ry="7" fill="#FFF8F5"></ellipse>
+            <circle cx="216" cy="125" r="3" fill="#4A2C2A"></circle>
+            <circle cx="208" cy="118" r="2.5" fill="#4A2C2A"></circle>
+            <circle cx="224" cy="118" r="2.5" fill="#4A2C2A"></circle>
+            <rect x="196" y="146" width="40" height="34" rx="12" fill="#8D5B4C" stroke="#4A2C2A" stroke-width="3"></rect>
+            <!-- Pink Ball -->
+            <circle cx="170" cy="176" r="15" fill="#EC4899" stroke="#4A2C2A" stroke-width="2.5"></circle>
+          </svg>
+        </div>
+          </div>
+
+          <!-- Right: Narrative + Pesan Dokter Anak -->
+          <div class="lg:col-span-6 flex flex-col justify-between space-y-4">
+            <div>
+              <span id="story-badge" class="inline-block bg-pinky-100 text-pinky-600 font-bold text-xs px-3 py-1 rounded-full border border-pinky-300 mb-2">Bab 1 • Bermain di Taman</span>
+              <h3 id="story-title" class="font-display font-bold text-xl sm:text-2xl text-choco-900 mb-3">Sore Ceria Raka &amp; Choco di Taman</h3>
+              <p id="story-text" class="text-choco-800 text-sm sm:text-base leading-relaxed">Sore hari yang sejuk, Raka dan sahabat boneka beruang cokelatnya, Choco, asyik bermain bola di taman rumah. Karena terburu-buru ingin mencetak gol, Raka lupa memakai baju lengan panjang dan losion anti-nyamuk.</p>
+            </div>
+
+            <!-- Pesan Dokter Anak Box -->
+            <div class="bg-pinky-100/90 rounded-2xl p-4 border-2 border-choco-900">
+              <div class="flex items-center gap-2 mb-1.5">
+                <span class="w-7 h-7 rounded-lg bg-choco-900 text-pinky-200 flex items-center justify-center text-xs">
+                  <i class="fa-solid fa-user-doctor"></i>
+                </span>
+                <span class="font-display font-bold text-xs sm:text-sm text-choco-900">
+                  Pesan Dokter Anak
+                </span>
+              </div>
+              <p id="story-doctor-tip" class="text-xs sm:text-sm text-choco-900 leading-relaxed font-medium">Nyamuk Aedes aegypti paling aktif menggigit pada pagi hari (pukul 08.00–10.00) dan sore hari (pukul 15.00–17.00). Lindungi anak dengan pakaian tertutup atau losion anti-nyamuk ramah anak saat bermain di luar rumah.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Story Controls -->
+        <div class="mt-7 pt-5 border-t-2 border-dashed border-choco-200 flex items-center justify-between gap-3">
+          <button type="button" id="btn-prev-story" onclick="changeStoryPage(-1)" class="btn-choco bg-choco-100 hover:bg-choco-200 disabled:opacity-40 disabled:pointer-events-none text-choco-900 font-display font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl flex items-center gap-2 cursor-pointer" disabled="">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>Halaman Sebelumnya</span>
+          </button>
+
+          <span id="story-progress-text" class="hidden sm:inline-block text-xs font-bold text-choco-700">1 / 6 Halaman</span>
+
+          <button type="button" id="btn-next-story" onclick="changeStoryPage(1)" class="btn-choco bg-pinky-400 hover:bg-pinky-500 text-white font-display font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl flex items-center gap-2 cursor-pointer"><span>Halaman Selanjutnya</span><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. DAFTAR PUSTAKA & REFERENSI ILMIAH TERSTRUKTUR
+  ========================================================== -->
+  <section id="pustaka" class="py-10 sm:py-14 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="bg-white rounded-[2rem] p-6 sm:p-9 card-choco">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 mb-6 border-b-2 border-choco-100">
+          <div>
+            <span class="inline-block bg-pinky-200 text-choco-900 font-display font-semibold text-xs uppercase tracking-wider px-3.5 py-1 rounded-full border border-choco-900 mb-2">
+              Bagian 03 • Sumber Ilmiah &amp; Daftar Pustaka
+            </span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-choco-900">
+              Daftar Pustaka &amp; Referensi Kedokteran
+            </h2>
+            <p class="text-choco-700 text-xs sm:text-sm mt-1">
+              Rujukan pedoman klinis pediatri nasional dan internasional (format sitasi ilmiah terstandar).
+            </p>
+          </div>
+
+          <button type="button" onclick="copyAllReferences()" class="btn-choco bg-choco-900 hover:bg-choco-800 text-pinky-100 font-display font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl inline-flex items-center gap-2 self-start sm:self-auto cursor-pointer">
+            <i class="fa-solid fa-copy text-pinky-300"></i>
+            <span>Salin Semua Referensi</span>
+          </button>
+        </div>
+
+        <ol id="bibliography-list" class="space-y-3.5">
+        <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-choco-50 border border-choco-200 text-xs sm:text-sm text-choco-900 leading-relaxed">
+          <span class="w-6 h-6 rounded-lg bg-pinky-300 text-choco-900 font-display font-bold text-xs flex items-center justify-center border border-choco-900 shrink-0 mt-0.5">
+            1
+          </span>
+          <span>Kementerian Kesehatan Republik Indonesia. (2021). <em>Pedoman Nasional Pelayanan Kedokteran (PNPK) Tata Laksana Infeksi Dengue Anak dan Remaja</em>. Jakarta: Kementerian Kesehatan RI.</span>
+        </li>
+      
+        <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-choco-50 border border-choco-200 text-xs sm:text-sm text-choco-900 leading-relaxed">
+          <span class="w-6 h-6 rounded-lg bg-pinky-300 text-choco-900 font-display font-bold text-xs flex items-center justify-center border border-choco-900 shrink-0 mt-0.5">
+            2
+          </span>
+          <span>Kementerian Kesehatan Republik Indonesia. (2020). <em>Buku Saku Petugas Kesehatan: Lintas Diare (Lima Langkah Tuntaskan Diare)</em>. Jakarta: Direktorat Jenderal Pencegahan dan Pengendalian Penyakit.</span>
+        </li>
+      
+        <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-choco-50 border border-choco-200 text-xs sm:text-sm text-choco-900 leading-relaxed">
+          <span class="w-6 h-6 rounded-lg bg-pinky-300 text-choco-900 font-display font-bold text-xs flex items-center justify-center border border-choco-900 shrink-0 mt-0.5">
+            3
+          </span>
+          <span>Kementerian Kesehatan Republik Indonesia. (2022). <em>Pedoman Pengendalian Infeksi Saluran Pernapasan Akut (ISPA) dan Pneumonia Balita</em>. Jakarta: Kementerian Kesehatan RI.</span>
+        </li>
+      
+        <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-choco-50 border border-choco-200 text-xs sm:text-sm text-choco-900 leading-relaxed">
+          <span class="w-6 h-6 rounded-lg bg-pinky-300 text-choco-900 font-display font-bold text-xs flex items-center justify-center border border-choco-900 shrink-0 mt-0.5">
+            4
+          </span>
+          <span>Kementerian Kesehatan Republik Indonesia. (2022). <em>Petunjuk Teknis Surveilans Campak-Rubella dan Tata Laksana Klinis Anak</em>. Jakarta: Kementerian Kesehatan RI.</span>
+        </li>
+      
+        <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-choco-50 border border-choco-200 text-xs sm:text-sm text-choco-900 leading-relaxed">
+          <span class="w-6 h-6 rounded-lg bg-pinky-300 text-choco-900 font-display font-bold text-xs flex items-center justify-center border border-choco-900 shrink-0 mt-0.5">
+            5
+          </span>
+          <span>Ikatan Dokter Anak Indonesia (IDAI). (2020). <em>Pedoman Pelayanan Medis Ikatan Dokter Anak Indonesia</em>. Jakarta: Badan Penerbit IDAI.</span>
+        </li>
+      
+        <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-choco-50 border border-choco-200 text-xs sm:text-sm text-choco-900 leading-relaxed">
+          <span class="w-6 h-6 rounded-lg bg-pinky-300 text-choco-900 font-display font-bold text-xs flex items-center justify-center border border-choco-900 shrink-0 mt-0.5">
+            6
+          </span>
+          <span>Ikatan Dokter Anak Indonesia (IDAI). (2023). <em>Jadwal Imunisasi Anak Usia 0–18 Tahun Rekomendasi Ikatan Dokter Anak Indonesia</em>. Jakarta: Badan Penerbit IDAI.</span>
+        </li>
+      
+        <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-choco-50 border border-choco-200 text-xs sm:text-sm text-choco-900 leading-relaxed">
+          <span class="w-6 h-6 rounded-lg bg-pinky-300 text-choco-900 font-display font-bold text-xs flex items-center justify-center border border-choco-900 shrink-0 mt-0.5">
+            7
+          </span>
+          <span>World Health Organization (WHO). (2019). <em>Dengue Guidelines for Diagnosis, Treatment, Prevention and Control</em>. Geneva: World Health Organization.</span>
+        </li>
+      
+        <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-choco-50 border border-choco-200 text-xs sm:text-sm text-choco-900 leading-relaxed">
+          <span class="w-6 h-6 rounded-lg bg-pinky-300 text-choco-900 font-display font-bold text-xs flex items-center justify-center border border-choco-900 shrink-0 mt-0.5">
+            8
+          </span>
+          <span>World Health Organization (WHO). (2019). <em>Revised WHO Classification and Treatment of Childhood Pneumonia at Health Facilities</em>. Geneva: World Health Organization.</span>
+        </li>
+      
+        <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-choco-50 border border-choco-200 text-xs sm:text-sm text-choco-900 leading-relaxed">
+          <span class="w-6 h-6 rounded-lg bg-pinky-300 text-choco-900 font-display font-bold text-xs flex items-center justify-center border border-choco-900 shrink-0 mt-0.5">
+            9
+          </span>
+          <span>Kliegman, R. M., St. Geme, J. W., Blum, N. J., Shah, S. S., Tasker, R. C., &amp; Wilson, K. M. (2020). <em>Nelson Textbook of Pediatrics</em> (21st ed.). Philadelphia: Elsevier.</span>
+        </li>
+      </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. RENCANA KARIER 5 TAHUN KE DEPAN & FILSAFAT ILMU KEDOKTERAN
+  ========================================================== -->
+  <section id="karier" class="py-10 sm:py-14 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="inline-block bg-pinky-200 text-choco-900 font-display font-semibold text-xs uppercase tracking-wider px-3.5 py-1 rounded-full border border-choco-900 mb-2">
+          Bagian 04 • Perencanaan Karier &amp; Analisis Kritis
+        </span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl md:text-4xl text-choco-900">
+          Rencana Karier 5 Tahun Setelah Lulus Profesi Dokter
+        </h2>
+        <p class="text-choco-800 text-sm sm:text-base mt-2 leading-relaxed">
+          Perencanaan strategis pengembangan karier jangka menengah yang mengintegrasikan pendidikan <strong>Dokter Spesialis Anak (Sp.A)</strong>, pengembangan <strong>klinik layanan kesehatan</strong>, dan pengelolaan <strong>unit usaha sampingan &amp; kewirausahaan beretika</strong> dengan landasan berpikir kritis <em>Filsafat Ilmu Kedokteran</em>.
+        </p>
+      </div>
+
+      <!-- 3 Career Pillars (Bahasa Formal Akademis + Keterangan Tambahan Komprehensif) -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-10">
+        <!-- Pillar 1: Spesialis Anak (Sp.A) -->
+        <article class="bg-white rounded-3xl p-6 card-choco flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="w-12 h-12 rounded-2xl bg-pinky-500 text-white flex items-center justify-center text-xl border-2 border-choco-900 shrink-0">
+                <i class="fa-solid fa-user-doctor"></i>
+              </span>
+              <span class="text-xs font-bold bg-pinky-100 text-pinky-600 px-3 py-1 rounded-full border border-pinky-300">
+                Pilar 01 • Tahun 1–5
+              </span>
+            </div>
+
+            <h3 class="font-display font-bold text-xl text-choco-900 mb-2.5">
+              1. Melanjutkan Pendidikan Dokter Spesialis Anak (Sp.A)
+            </h3>
+
+            <p class="text-sm text-choco-800 leading-relaxed mb-4">
+              Menempuh Program Pendidikan Dokter Spesialis (PPDS) Ilmu Kesehatan Anak sebagai komitmen utama dalam memperdalam keahlian klinis dan pengabdian medis pada populasi pediatri secara paripurna.
+            </p>
+
+            <!-- Keterangan Tambahan Terstruktur -->
+            <div class="bg-pinky-50 rounded-2xl p-4 border border-pinky-200 space-y-2 mb-4">
+              <p class="text-xs font-bold uppercase tracking-wide text-pinky-600">
+                <i class="fa-solid fa-list-check mr-1"></i>Keterangan &amp; Fokus Pengembangan:
+              </p>
+              <ul class="text-xs text-choco-900 space-y-1.5 list-disc list-inside leading-relaxed">
+                <li><strong>Pendalaman Kompetensi Klinis Pediatri:</strong> Menguasai tata laksana komprehensif kegawatdaruratan anak, infeksi tropis, serta gangguan sistem organ pada bayi, anak, dan remaja.</li>
+                <li><strong>Pemantauan Tumbuh Kembang &amp; Imunisasi:</strong> Mengoptimalkan deteksi dini penyimpangan pertumbuhan dan perkembangan serta cakupan imunisasi dasar maupun lanjutan.</li>
+                <li><strong>Pencegahan Penyakit Usia Dini:</strong> Mengedepankan edukasi nutrisi, pencegahan stunting, dan pengendalian penyakit menular maupun tidak menular sejak masa awal kehidupan.</li>
+                <li><strong>Kontribusi Penelitian Klinis:</strong> Aktif menyusun karya ilmiah dan kajian berbasis bukti (<em>evidence-based medicine</em>) guna meningkatkan mutu pelayanan kesehatan anak nasional.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="bg-choco-100 rounded-xl px-3.5 py-2.5 border border-choco-300 text-xs font-semibold text-choco-900">
+            <i class="fa-solid fa-award text-pinky-600 mr-1.5"></i>Target: Lulus Kompeten sebagai Dokter Spesialis Anak (Sp.A)
+          </div>
+        </article>
+
+        <!-- Pillar 2: Mengembangkan Klinik Layanan Kesehatan -->
+        <article class="bg-white rounded-3xl p-6 card-choco flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="w-12 h-12 rounded-2xl bg-choco-900 text-pinky-200 flex items-center justify-center text-xl border-2 border-choco-900 shrink-0">
+                <i class="fa-solid fa-house-medical"></i>
+              </span>
+              <span class="text-xs font-bold bg-choco-100 text-choco-900 px-3 py-1 rounded-full border border-choco-300">
+                Pilar 02 • Tahun 2–5
+              </span>
+            </div>
+
+            <h3 class="font-display font-bold text-xl text-choco-900 mb-2.5">
+              2. Mengembangkan Klinik Layanan Kesehatan
+            </h3>
+
+            <p class="text-sm text-choco-800 leading-relaxed mb-4">
+              Berperan strategis dalam meningkatkan kapasitas, kualitas tata kelola, dan standar mutu pelayanan pada klinik layanan kesehatan agar mampu menjawab kebutuhan kesehatan masyarakat secara modern dan berkelanjutan.
+            </p>
+
+            <!-- Keterangan Tambahan Terstruktur -->
+            <div class="bg-choco-50 rounded-2xl p-4 border border-choco-200 space-y-2 mb-4">
+              <p class="text-xs font-bold uppercase tracking-wide text-choco-800">
+                <i class="fa-solid fa-list-check mr-1 text-pinky-600"></i>Keterangan &amp; Fokus Pengembangan:
+              </p>
+              <ul class="text-xs text-choco-900 space-y-1.5 list-disc list-inside leading-relaxed">
+                <li><strong>Transformasi Tata Kelola &amp; Mutu:</strong> Menerapkan standar operasional prosedur (SOP) klinis yang terukur, audit mutu berkala, serta budaya keselamatan pasien (<em>patient safety</em>).</li>
+                <li><strong>Unit Layanan Terpadu Ramah Anak &amp; Keluarga:</strong> Menghadirkan konsep <em>family-centered pediatric care</em> yang mencakup poli konsultasi anak, klinik laktasi, imunisasi, dan skrining tumbuh kembang.</li>
+                <li><strong>Digitalisasi Rekam Medis &amp; Sistem Layanan:</strong> Mengintegrasikan Rekam Medis Elektronik (RME), sistem reservasi daring, dan pemantauan riwayat kesehatan pasien secara akurat.</li>
+                <li><strong>Program Promotif-Preventif Komunitas:</strong> Menyelenggarakan penyuluhan kesehatan rutin dan kelas edukasi orang tua bagi masyarakat di sekitar wilayah operasional klinik.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="bg-pinky-100 rounded-xl px-3.5 py-2.5 border border-pinky-300 text-xs font-semibold text-choco-900">
+            <i class="fa-solid fa-hospital-user text-pinky-600 mr-1.5"></i>Target: Klinik Terakreditasi dengan Layanan Terpadu Ramah Anak
+          </div>
+        </article>
+
+        <!-- Pillar 3: Mengembangkan Unit Usaha Sampingan & Kewirausahaan Beretika -->
+        <article class="bg-white rounded-3xl p-6 card-choco flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="w-12 h-12 rounded-2xl bg-pinky-400 text-white flex items-center justify-center text-xl border-2 border-choco-900 shrink-0">
+                <i class="fa-solid fa-briefcase"></i>
+              </span>
+              <span class="text-xs font-bold bg-pinky-100 text-pinky-600 px-3 py-1 rounded-full border border-pinky-300">
+                Pilar 03 • Tahun 1–5
+              </span>
+            </div>
+
+            <h3 class="font-display font-bold text-xl text-choco-900 mb-2.5">
+              3. Mengembangkan Unit Usaha Sampingan &amp; Kewirausahaan Beretika
+            </h3>
+
+            <p class="text-sm text-choco-800 leading-relaxed mb-4">
+              Membangun kemandirian finansial dan ekosistem inovasi melalui pengembangan berbagai unit usaha penunjang yang dikelola secara profesional dengan tetap menjunjung tinggi etika profesi kedokteran.
+            </p>
+
+            <!-- Keterangan Tambahan Terstruktur -->
+            <div class="bg-pinky-50 rounded-2xl p-4 border border-pinky-200 space-y-2 mb-4">
+              <p class="text-xs font-bold uppercase tracking-wide text-pinky-600">
+                <i class="fa-solid fa-list-check mr-1"></i>Keterangan &amp; Fokus Pengembangan:
+              </p>
+              <ul class="text-xs text-choco-900 space-y-1.5 list-disc list-inside leading-relaxed">
+                <li><strong>Media Edukasi Kesehatan Keluarga:</strong> Mengembangkan platform literasi kesehatan anak, buku cerita edukatif, dan modul panduan parenting berbasis ilmiah.</li>
+                <li><strong>Produk Pendukung Tumbuh Kembang Terkurasi:</strong> Menyediakan sarana stimulasi edukatif dan kebutuhan nutrisi penunjang kesehatan anak yang terverifikasi secara ilmiah.</li>
+                <li><strong>Diversifikasi Usaha Jasa &amp; Kreatif Mandiri:</strong> Mengelola unit usaha non-klinis secara terstruktur melalui tim manajerial profesional guna memperkuat stabilitas ekonomi.</li>
+                <li><strong>Integritas Tanpa Konflik Kepentingan:</strong> Memisahkan secara tegas tata kelola bisnis dari keputusan medis klinis demi menjaga objektivitas dan kepercayaan pasien.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="bg-choco-100 rounded-xl px-3.5 py-2.5 border border-choco-300 text-xs font-semibold text-choco-900">
+            <i class="fa-solid fa-shield-heart text-pinky-600 mr-1.5"></i>Target: Kemandirian Ekonomi yang Selaras dengan Kode Etik Kedokteran
+          </div>
+        </article>
+      </div>
+
+      <!-- Critical Thinking Analysis: Filsafat Ilmu Kedokteran (Interactive Tabs) -->
+      <div class="bg-white rounded-[2rem] p-6 sm:p-8 card-choco">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-6 border-b-2 border-dashed border-choco-200">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-pinky-600">
+              Landasan Berpikir Kritis • Filsafat Ilmu Kedokteran
+            </span>
+            <h3 class="font-display font-bold text-xl sm:text-2xl text-choco-900 mt-0.5">
+              Analisis Ontologis, Epistemologis, dan Aksiologis Perencanaan Karier
+            </h3>
+          </div>
+
+          <!-- Philosophy Dimension Tabs -->
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Dimensi Filsafat Ilmu Kedokteran">
+            <button type="button" onclick="selectPhilosophyTab('ontologi', this)" class="phil-tab btn-choco font-display font-semibold text-xs sm:text-sm px-4 py-2 rounded-xl cursor-pointer bg-choco-900 text-pinky-100">
+              1. Dimensi Ontologis
+            </button>
+            <button type="button" onclick="selectPhilosophyTab('epistemologi', this)" class="phil-tab btn-choco bg-pinky-100 text-choco-900 font-display font-semibold text-xs sm:text-sm px-4 py-2 rounded-xl cursor-pointer">
+              2. Dimensi Epistemologis
+            </button>
+            <button type="button" onclick="selectPhilosophyTab('aksiologi', this)" class="phil-tab btn-choco bg-pinky-100 text-choco-900 font-display font-semibold text-xs sm:text-sm px-4 py-2 rounded-xl cursor-pointer">
+              3. Dimensi Aksiologis
+            </button>
+          </div>
+        </div>
+
+        <!-- Active Philosophy Dimension Content -->
+        <div id="philosophy-content" class="bg-gradient-to-br from-choco-50 to-pinky-50 rounded-2xl p-5 sm:p-7 border-2 border-choco-900 page-fade">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-10 h-10 rounded-2xl bg-pinky-400 text-white flex items-center justify-center text-lg border-2 border-choco-900 shrink-0">
+            <i class="fa-solid fa-seedling"></i>
+          </span>
+          <h4 class="font-display font-bold text-lg sm:text-xl text-choco-900">
+            Dimensi Ontologis: Hakikat Anak &amp; Ekosistem Pelayanan Kesehatan
+          </h4>
+        </div>
+        <ul class="space-y-3 text-xs sm:text-sm text-choco-900 leading-relaxed">
+          
+            <li class="bg-white/90 rounded-2xl p-3.5 border border-choco-200 flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-pinky-500 mt-1 shrink-0"></i>
+              <span><strong>Anak sebagai Subjek Manusia dalam Fase Fundamental Pertumbuhan:</strong> Secara ontologis, fase anak merupakan fondasi determinan bagi kualitas pertumbuhan biologis, perkembangan kognitif, serta kematangan psikososial manusia sepanjang siklus kehidupan. Pemilihan spesialisasi <em>Dokter Spesialis Anak (Sp.A)</em> berakar pada kesadaran bahwa intervensi medis pada masa anak menentukan derajat kesehatan generasi mendatang.</span>
+            </li>
+          
+            <li class="bg-white/90 rounded-2xl p-3.5 border border-choco-200 flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-pinky-500 mt-1 shrink-0"></i>
+              <span><strong>Klinik Layanan Kesehatan sebagai Ekosistem Kesehatan Masyarakat:</strong> Pengembangan klinik dipahami bukan sekadar sebagai entitas fisik, melainkan sebagai ruang pengabdian yang mendekatkan pelayanan promotif, preventif, dan kuratif yang ramah anak dan keluarga kepada masyarakat.</span>
+            </li>
+          
+            <li class="bg-white/90 rounded-2xl p-3.5 border border-choco-200 flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-pinky-500 mt-1 shrink-0"></i>
+              <span><strong>Unit Usaha Penunjang sebagai Instrumen Kemandirian Berkelanjutan:</strong> Pengembangan unit usaha sampingan diposisikan sebagai penopang kemandirian finansial dan inovasi literasi kesehatan agar praktik profesi kedokteran dapat dijalankan secara bermartabat dan berkelanjutan.</span>
+            </li>
+          
+        </ul>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. BIODATA PENULIS (HALAMAN / BAGIAN TERAKHIR)
+  ========================================================== -->
+  <footer id="biodata" class="mt-auto pt-8 pb-14 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="bg-choco-900 text-choco-50 rounded-[2rem] p-6 sm:p-10 border-4 border-pinky-300 shadow-choco-lg relative overflow-hidden">
+        <!-- Decorative Circles -->
+        <div class="absolute -top-12 -right-12 w-44 h-44 rounded-full bg-pinky-500/20 pointer-events-none"></div>
+        <div class="absolute -bottom-12 -left-12 w-40 h-40 rounded-full bg-pinky-300/15 pointer-events-none"></div>
+
+        <div class="relative z-10 flex flex-col md:flex-row items-center md:items-start gap-7">
+          <!-- Logo UNUSA Badge -->
+          <div class="flex flex-col items-center gap-2.5 shrink-0">
+            <div class="relative group">
+              <div id="footer-logo-box" class="w-24 h-24 rounded-3xl bg-white p-2 border-4 border-pinky-300 shadow-lg flex items-center justify-center overflow-hidden">
+                <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo UNUSA">
+                  <rect width="120" height="120" rx="14" fill="#FFFFFF"></rect>
+                  <g fill="#C69214">
+                    <polygon points="60,6 62.4,13 69.8,13 63.8,17.3 66.1,24.3 60,20 53.9,24.3 56.2,17.3 50.2,13 57.6,13"></polygon>
+                    <polygon points="41,11 42.9,16.5 48.7,16.5 44,19.9 45.8,25.4 41,22 36.2,25.4 38,19.9 33.3,16.5 39.1,16.5"></polygon>
+                    <polygon points="79,11 80.9,16.5 86.7,16.5 82,19.9 83.8,25.4 79,22 74.2,25.4 76,19.9 71.3,16.5 77.1,16.5"></polygon>
+                    <polygon points="25,23 26.7,27.8 31.8,27.8 27.7,30.8 29.3,35.6 25,32.6 20.7,35.6 22.3,30.8 18.2,27.8 23.3,27.8"></polygon>
+                    <polygon points="95,23 96.7,27.8 101.8,27.8 97.7,30.8 99.3,35.6 95,32.6 90.7,35.6 92.3,30.8 88.2,27.8 93.3,27.8"></polygon>
+                    <polygon points="15,40 16.5,44.4 21.1,44.4 17.4,47.1 18.8,51.5 15,48.8 11.2,51.5 12.6,47.1 8.9,44.4 13.5,44.4"></polygon>
+                    <polygon points="105,40 106.5,44.4 111.1,44.4 107.4,47.1 108.8,51.5 105,48.8 101.2,51.5 102.6,47.1 98.9,44.4 103.5,44.4"></polygon>
+                    <polygon points="13,59 14.4,63.1 18.7,63.1 15.2,65.6 16.5,69.7 13,67.2 9.5,69.7 10.8,65.6 7.3,63.1 11.6,63.1"></polygon>
+                    <polygon points="107,59 108.4,63.1 112.7,63.1 109.2,65.6 110.5,69.7 107,67.2 103.5,69.7 104.8,65.6 101.3,63.1 105.6,63.1"></polygon>
+                  </g>
+                  <polygon points="60,26 88,41 80,46 60,35 40,46 32,41" fill="#E69F00"></polygon>
+                  <polygon points="60,40 70,45.5 60,51 50,45.5" fill="#E69F00"></polygon>
+                  <polygon points="32,45 41,50 41,81 57,90 57,54 60,55.8 63,54 63,90 79,81 79,50 88,45 88,86 60,101 32,86" fill="#0B6E2E"></polygon>
+                  <text x="60" y="114" text-anchor="middle" fill="#0B6E2E" font-family="Georgia, serif" font-weight="700" font-size="17" letter-spacing="1">UNUSA</text>
+                </svg>
+              </div>
+              <button type="button" onclick="triggerLogoUpload()" title="Ganti file logo UNUSA (opsional)" class="absolute -bottom-1.5 -right-1.5 w-7 h-7 rounded-full bg-pinky-400 hover:bg-pinky-500 text-white border-2 border-choco-900 flex items-center justify-center text-xs shadow cursor-pointer">
+                <i class="fa-solid fa-camera"></i>
+              </button>
+            </div>
+            <span class="text-xs font-bold tracking-wider uppercase text-pinky-300 text-center">
+              UNUSA Surabaya
+            </span>
+          </div>
+
+          <!-- Biodata Fields -->
+          <div class="flex-1 w-full">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div>
+                <span class="inline-block bg-pinky-400 text-choco-900 font-display font-bold text-xs uppercase tracking-wider px-3 py-1 rounded-full mb-1.5">
+                  Halaman Terakhir • Biodata Penulis
+                </span>
+                <h2 class="font-display font-bold text-2xl sm:text-3xl text-white">
+                  Identitas Mahasiswa Penyusun
+                </h2>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <button type="button" onclick="focusBiodataEdit()" class="bg-pinky-400 hover:bg-pinky-300 text-choco-900 font-bold text-xs px-3.5 py-2 rounded-xl transition-colors cursor-pointer">
+                  <i class="fa-solid fa-pen-to-square mr-1"></i>Edit Biodata
+                </button>
+                <button type="button" onclick="saveBiodata(true)" class="bg-white/15 hover:bg-white/25 text-pinky-200 border border-pinky-300/40 font-semibold text-xs px-3.5 py-2 rounded-xl transition-colors cursor-pointer">
+                  <i class="fa-solid fa-floppy-disk mr-1"></i>Simpan
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-choco-800/90 rounded-2xl p-5 border-2 border-pinky-300/40 space-y-3.5 text-sm sm:text-base">
+              <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4 pb-2.5 border-b border-white/10">
+                <span class="font-bold text-pinky-300 sm:w-32 shrink-0">Nama:</span>
+                <span id="bio-nama" contenteditable="true" onblur="saveBiodata(false)" class="font-semibold text-white px-2 py-0.5 rounded">Anisah Amelia Nur Mashudi</span>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4 pb-2.5 border-b border-white/10">
+                <span class="font-bold text-pinky-300 sm:w-32 shrink-0">NIM:</span>
+                <span id="bio-nim" contenteditable="true" onblur="saveBiodata(false)" class="font-semibold text-white px-2 py-0.5 rounded">
+                  5130025016</span>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4">
+                <span class="font-bold text-pinky-300 sm:w-32 shrink-0">Fakultas:</span>
+                <span id="bio-fakultas" contenteditable="true" onblur="saveBiodata(false)" class="font-semibold text-white px-2 py-0.5 rounded">
+                  Fakultas Kedokteran — Universitas Nahdlatul Ulama Surabaya (UNUSA)
+                </span>
+              </div>
+            </div>
+
+            <p class="text-xs text-pinky-200/80 mt-4 flex flex-wrap items-center justify-between gap-2">
+              <span>UAB Mata Kuliah Filsafat Ilmu Kedokteran • Katalog Penyakit Anak &amp; Buku Cerita Bergambar</span>
+              <span>© 2026 Universitas Nahdlatul Ulama Surabaya</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL 1: DETAIL LENGKAP PENYAKIT ANAK
+  ========================================================== -->
+  <div id="disease-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-choco-900/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-disease-title">
+    <div class="bg-choco-50 w-full max-w-3xl max-h-[90vh] rounded-[2rem] border-4 border-choco-900 shadow-2xl flex flex-col overflow-hidden page-fade">
+      <!-- Modal Header -->
+      <div class="bg-pinky-200 px-6 py-4 border-b-2 border-choco-900 flex items-center justify-between gap-3">
+        <div>
+          <span id="modal-disease-cat" class="inline-block bg-white text-choco-900 text-xs font-bold px-3 py-0.5 rounded-full border border-choco-900 mb-1">
+            Kategori
+          </span>
+          <h3 id="modal-disease-title" class="font-display font-bold text-xl sm:text-2xl text-choco-900">
+            Nama Penyakit
+          </h3>
+        </div>
+        <button type="button" onclick="closeDiseaseModal()" aria-label="Tutup detail penyakit" class="w-10 h-10 rounded-2xl bg-white hover:bg-pinky-400 hover:text-white text-choco-900 border-2 border-choco-900 flex items-center justify-center text-lg transition-colors cursor-pointer shrink-0">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Modal Scrollable Content -->
+      <div id="modal-disease-body" class="p-6 overflow-y-auto space-y-5 text-sm sm:text-base text-choco-900">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="bg-pinky-100 px-6 py-3.5 border-t-2 border-choco-900 flex justify-end">
+        <button type="button" onclick="closeDiseaseModal()" class="btn-choco bg-choco-900 text-pinky-100 font-display font-semibold text-sm px-5 py-2 rounded-xl cursor-pointer">
+          Tutup Detail
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 2: PANDUAN & SALIN KODE EMBED GOOGLE SITES
+  ========================================================== -->
+  <div id="embed-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-choco-900/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="embed-modal-title">
+    <div class="bg-choco-50 w-full max-w-2xl rounded-[2rem] border-4 border-choco-900 shadow-2xl overflow-hidden page-fade">
+      <div class="bg-pinky-300 px-6 py-4 border-b-2 border-choco-900 flex items-center justify-between">
+        <h3 id="embed-modal-title" class="font-display font-bold text-xl text-choco-900">
+          <i class="fa-solid fa-globe mr-2"></i>Panduan Full-Page Embed di Google Sites
+        </h3>
+        <button type="button" onclick="closeEmbedModal()" aria-label="Tutup panduan embed" class="w-9 h-9 rounded-xl bg-white text-choco-900 border-2 border-choco-900 flex items-center justify-center cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-4 text-sm text-choco-900">
+        <div class="bg-pinky-100 rounded-2xl p-4 border-2 border-choco-900">
+          <p class="font-bold text-choco-900 mb-2">Langkah-Langkah Menyematkan ke Google Sites:</p>
+          <ol class="list-decimal list-inside space-y-1.5 leading-relaxed">
+            <li>Isi terlebih dahulu <strong>Nama</strong> dan <strong>NIM</strong> Anda pada bagian <em>Biodata Penulis</em> di bagian akhir halaman.</li>
+            <li>Klik tombol <strong>Salin Kode HTML Lengkap</strong> di bawah ini.</li>
+            <li>Buka situs <strong>Google Sites</strong> Anda → buat halaman baru (atau pilih halaman utama).</li>
+            <li>Pilih menu <strong>Sisipkan (Insert)</strong> → <strong>Sematkan (Embed)</strong> → pilih tab <strong>Sematkan Kode (Embed Code)</strong>.</li>
+            <li>Tempelkan (<em>Paste</em>) kode HTML yang sudah disalin, klik <strong>Berikutnya</strong> lalu <strong>Sisipkan</strong>.</li>
+            <li>Tarik area embed hingga memenuhi layar penuh (<em>Full-Page Embed</em>), lalu klik <strong>Publikasikan (Publish)</strong> untuk memperoleh link website tugas UAB Anda.</li>
+          </ol>
+        </div>
+
+        <div class="flex flex-wrap justify-end gap-3 pt-2">
+          <button type="button" onclick="closeEmbedModal()" class="btn-choco bg-white text-choco-900 font-display font-semibold text-sm px-4 py-2.5 rounded-xl cursor-pointer">
+            Batal
+          </button>
+          <button type="button" onclick="copyFullWebsiteHTML()" class="btn-choco bg-pinky-400 hover:bg-pinky-500 text-white font-display font-semibold text-sm px-5 py-2.5 rounded-xl flex items-center gap-2 cursor-pointer">
+            <i class="fa-solid fa-copy"></i>
+            <span>Salin Kode HTML Lengkap</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-choco-900 text-pinky-100 border-2 border-pinky-300 px-4 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-semibold items-center gap-2.5">
+    <i class="fa-solid fa-circle-check text-pinky-400 text-base"></i>
+    <span id="toast-message">Berhasil!</span>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT LOGIC (DATA, INTERACTIVITY, STORYBOOK, TABS)
+  ========================================================== -->
+  <script>
+    // =========================================================
+    // 1. DATA KATALOG PENYAKIT ANAK (4 PENYAKIT LENGKAP)
+    // =========================================================
+    const diseasesData = [
+      {
+        id: 'dbd',
+        name: 'Demam Berdarah Dengue (DBD) pada Anak',
+        category: 'Infeksi Virus',
+        badgeColor: 'bg-pinky-100 text-pinky-600 border-pinky-300',
+        shortDesc: 'Infeksi virus dengue yang ditularkan melalui gigitan nyamuk Aedes aegypti dengan risiko demam tinggi mendadak dan kebocoran plasma.',
+        description: 'Demam Berdarah Dengue (DBD) merupakan penyakit infeksi virus akut yang disebabkan oleh virus Dengue (serotipe DENV-1 hingga DENV-4) dan ditularkan melalui gigitan nyamuk betina Aedes aegypti maupun Aedes albopictus. Pada populasi anak, DBD memiliki spektrum klinis mulai dari demam dengue ringan hingga sindrom syok dengue akibat peningkatan permeabilitas kapiler dan kebocoran plasma.',
+        symptoms: [
+          'Demam tinggi mendadak (39°C–40°C) berlangsung terus-menerus selama 2–7 hari (pola kurva pelana kuda).',
+          'Nyeri kepala hebat, nyeri retro-orbital (di belakang bola mata), nyeri otot (mialgia), dan nyeri sendi (artralgia).',
+          'Mual, muntah, penurunan nafsu makan, serta muncul ruam kemerahan atau bintik perdarahan kulit (petekie).',
+          'Tanda bahaya (Warning Signs / Red Flags): nyeri perut hebat atau nyeri tekan abdomen, muntah persisten, anak tampak sangat lemas atau gelisah, perdarahan mukosa (mimisan/gusi berdarah), pembesaran hati, serta penurunan suhu tubuh mendadak disertai ekstremitas dingin (tanda awal syok).'
+        ],
+        prevention: [
+          'Menerapkan Pemberantasan Sarang Nyamuk (PSN) melalui gerakan 3M Plus secara rutin: Menguras tempat penampungan air minimal seminggu sekali, Menutup rapat wadah penampungan air, dan Mendaur ulang barang bekas yang berpotensi menampung air hujan.',
+          'Langkah Plus: menaburkan bubuk larvasida pada penampungan air yang sulit dikuras, menggunakan kelambu saat anak tidur siang/sore, mengoleskan losion anti-nyamuk ramah anak, serta memelihara ikan pemakan jentik.',
+          'Mempertimbangkan vaksinasi dengue sesuai rekomendasi dokter spesialis anak dan jadwal usia yang berlaku.'
+        ],
+        treatment: [
+          'Terapi suportif dengan pemantauan keseimbangan cairan secara ketat (rehidrasi oral dengan air putih, oralit, jus buah, atau cairan intravena kristaloid bila terdapat tanda bahaya/asupan oral tidak adekuat).',
+          'Pemberian antipiretik parasetamol sesuai dosis berat badan anak (10–15 mg/kgBB/kali pemberian) untuk menurunkan demam serta kompres hangat.',
+          'Menghindari obat golongan aspirin dan NSAID (seperti ibuprofen) karena dapat meningkatkan risiko perdarahan saluran cerna dan gangguan fungsi trombosit.',
+          'Pemantauan laboratorium berkala (hematokrit dan trombosit) serta segera membawa anak ke fasilitas pelayanan kesehatan apabila muncul tanda bahaya.'
+        ],
+        references: [
+          'Kementerian Kesehatan RI. (2021). Pedoman Nasional Pelayanan Kedokteran (PNPK) Tata Laksana Infeksi Dengue Anak dan Remaja. Jakarta: Kemenkes RI.',
+          'Ikatan Dokter Anak Indonesia (IDAI). (2020). Pedoman Pelayanan Medis: Infeksi Virus Dengue pada Anak. Jakarta: Badan Penerbit IDAI.',
+          'World Health Organization (WHO). (2019). Dengue Guidelines for Diagnosis, Treatment, Prevention and Control. Geneva: WHO.'
+        ],
+        svg: `
+          <svg viewBox="0 0 280 170" class="w-full h-40 rounded-xl bg-pinky-50" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="55" cy="42" r="24" fill="#FBCFE8" opacity="0.7"/>
+            <circle cx="235" cy="130" r="28" fill="#EAD5C9" opacity="0.7"/>
+            <!-- Cute Aedes Mosquito Illustration -->
+            <ellipse cx="140" cy="88" rx="28" ry="12" fill="#4A2C2A"/>
+            <path d="M126 78 L126 98 M136 76 L136 100 M146 76 L146 100 M156 78 L156 98" stroke="#FFFFFF" stroke-width="2.5"/>
+            <circle cx="107" cy="86" r="10" fill="#78350F" stroke="#4A2C2A" stroke-width="2"/>
+            <circle cx="104" cy="83" r="3" fill="#FFFFFF"/>
+            <circle cx="104" cy="83" r="1.5" fill="#4A2C2A"/>
+            <line x1="97" y1="88" x2="76" y2="94" stroke="#4A2C2A" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- Wings -->
+            <ellipse cx="142" cy="64" rx="22" ry="10" transform="rotate(-18 142 64)" fill="#F9A8D4" stroke="#4A2C2A" stroke-width="2" opacity="0.9"/>
+            <ellipse cx="152" cy="68" rx="20" ry="9" transform="rotate(-6 152 68)" fill="#FCE7F3" stroke="#4A2C2A" stroke-width="2" opacity="0.9"/>
+            <!-- Striped Legs -->
+            <path d="M124 98 L108 124 L96 130" stroke="#4A2C2A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M140 100 L140 128 L130 138" stroke="#4A2C2A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M156 98 L174 124 L188 130" stroke="#4A2C2A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <!-- Shield Badge -->
+            <rect x="195" y="24" width="62" height="30" rx="12" fill="#EC4899" stroke="#4A2C2A" stroke-width="2"/>
+            <text x="226" y="43" text-anchor="middle" fill="#FFFFFF" font-family="Fredoka, sans-serif" font-weight="700" font-size="12">3M Plus</text>
+          </svg>
+        `
+      },
+      {
+        id: 'diare',
+        name: 'Diare Akut & Dehidrasi pada Anak',
+        category: 'Pencernaan',
+        badgeColor: 'bg-choco-100 text-choco-900 border-choco-300',
+        shortDesc: 'Peningkatan frekuensi buang air besar cair (>3 kali/hari) selama <14 hari yang berisiko memicu dehidrasi pada anak.',
+        description: 'Diare akut pada anak didefinisikan sebagai perubahan konsistensi tinja menjadi lembek atau cair dengan frekuensi buang air besar meningkat (umumnya ≥3 kali dalam 24 jam) yang berlangsung kurang dari 14 hari. Penyebab tersering pada anak adalah infeksi virus (terutama Rotavirus), diikuti infeksi bakteri dan parasit melalui jalur fekal-oral.',
+        symptoms: [
+          'Buang air besar encer atau cair lebih dari 3 kali sehari, terkadang disertai lendir atau darah (disentri).',
+          'Muntah, nyeri atau kram perut, demam ringan, serta anak tampak rewel dan gelisah.',
+          'Tanda dehidrasi ringan-sedang: anak tampak sangat haus, mata sedikit cekung, mukosa bibir kering, dan turgor kulit kembali agak lambat.',
+          'Tanda bahaya dehidrasi berat (Red Flags): anak letargis/sulit dibangunkan, mata sangat cekung, tidak keluar air mata saat menangis, malas atau tidak bisa minum, turgor kulit kembali sangat lambat (>2 detik), serta produksi urine sangat berkurang.'
+        ],
+        prevention: [
+          'Pemberian imunisasi Rotavirus sesuai jadwal rekomendasi IDAI untuk mencegah diare berat akibat rotavirus.',
+          'Pemberian Air Susu Ibu (ASI) eksklusif selama 6 bulan pertama kehidupan dan dilanjutkan bersama MPASI higienis.',
+          'Membiasakan cuci tangan pakai sabun (CTPS) dengan air mengalir sebelum menyiapkan makanan, sebelum makan, dan setelah buang air.',
+          'Menjamin ketersediaan air minum yang dimasak matang serta sanitasi lingkungan dan jamban sehat.'
+        ],
+        treatment: [
+          'Menerapkan 5 Pilar LINTAS DIARE (Lima Langkah Tuntaskan Diare):',
+          '1) Rehidrasi menggunakan Oralit osmolaritas rendah setiap kali anak mencret untuk mengganti cairan dan elektrolit yang hilang.',
+          '2) Suplementasi tablet Zink selama 10 hari berturut-turut meskipun diare sudah berhenti (10 mg/hari untuk usia <6 bulan; 20 mg/hari untuk usia ≥6 bulan) guna mempercepat regenerasi mukosa usus.',
+          '3) Meneruskan pemberian ASI dan makanan bergizi dalam porsi kecil tetapi sering.',
+          '4) Pemberian antibiotik secara selektif hanya atas indikasi medis dokter (misalnya disentri atau kolera), serta 5) Edukasi orang tua mengenai tanda bahaya dehidrasi.'
+        ],
+        references: [
+          'Kementerian Kesehatan RI. (2020). Buku Saku Petugas Kesehatan: Lintas Diare (Lima Langkah Tuntaskan Diare). Jakarta: Direktorat Jenderal P2P Kemenkes RI.',
+          'World Health Organization (WHO). (2017). Diarrhoeal Disease & Pocket Book of Hospital Care for Children (2nd ed.). Geneva: WHO.',
+          'Ikatan Dokter Anak Indonesia (IDAI). (2021). Konsensus Tata Laksana Diare Akut pada Anak. Jakarta: Badan Penerbit IDAI.'
+        ],
+        svg: `
+          <svg viewBox="0 0 280 170" class="w-full h-40 rounded-xl bg-choco-50" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="64" cy="128" r="24" fill="#FCE7F3"/>
+            <circle cx="222" cy="40" r="22" fill="#FBCFE8" opacity="0.7"/>
+            <!-- Oralit Glass & Water Droplet -->
+            <path d="M98 48 L108 132 C109 138, 114 142, 120 142 L152 142 C158 142, 163 138, 164 132 L174 48 Z" fill="#FFFFFF" stroke="#4A2C2A" stroke-width="3"/>
+            <path d="M103 82 L169 82 L163 132 C162 136, 158 139, 152 139 L120 139 C114 139, 110 136, 109 132 Z" fill="#93C5FD" opacity="0.8"/>
+            <path d="M150 28 L136 105" stroke="#EC4899" stroke-width="5" stroke-linecap="round"/>
+            <!-- Cute Smile on Glass -->
+            <circle cx="127" cy="108" r="2.8" fill="#4A2C2A"/>
+            <circle cx="145" cy="108" r="2.8" fill="#4A2C2A"/>
+            <path d="M131 116 Q136 121 141 116" stroke="#4A2C2A" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+            <!-- Zink + Oralit Badge -->
+            <rect x="184" y="84" width="74" height="34" rx="14" fill="#78350F" stroke="#4A2C2A" stroke-width="2.5"/>
+            <text x="221" y="105" text-anchor="middle" fill="#FCE7F3" font-family="Fredoka, sans-serif" font-weight="700" font-size="12">Oralit + Zink</text>
+          </svg>
+        `
+      },
+      {
+        id: 'pneumonia',
+        name: 'Pneumonia pada Anak',
+        category: 'Saluran Napas',
+        badgeColor: 'bg-pinky-100 text-pinky-600 border-pinky-300',
+        shortDesc: 'Infeksi akut pada jaringan paru (alveoli) oleh bakteri atau virus yang menyebabkan batuk, demam, dan napas cepat.',
+        description: 'Pneumonia adalah infeksi akut yang menyerang parenkim paru (alveoli dan jaringan interstisial), menyebabkan kantung udara terisi cairan atau pus sehingga pertukaran oksigen terganggu. Patogen tersering pada anak meliputi Streptococcus pneumoniae, Haemophilus influenzae tipe b (Hib), serta virus respiratori seperti RSV.',
+        symptoms: [
+          'Demam disertai batuk (kering maupun berdahak) dan pilek.',
+          'Napas cepat (takipnea) sesuai ambang batas usia WHO: ≥60 kali/menit (usia <2 bulan), ≥50 kali/menit (usia 2–11 bulan), atau ≥40 kali/menit (usia 1–5 tahun).',
+          'Tarikan dinding dada bagian bawah ke dalam (retraksi subkostal) saat anak menarik napas.',
+          'Tanda bahaya pneumonia berat (Red Flags): kebiruan pada bibir atau ujung jari (sianosis), napas cuping hidung, merintih (grunting), anak tidak mau menyusu/minum, muntah berulang, kejang, atau penurunan kesadaran.'
+        ],
+        prevention: [
+          'Imunisasi dasar dan lanjutan lengkap sesuai jadwal IDAI, khususnya vaksin PCV (Pneumococcal Conjugate Vaccine), Hib, DPT, dan Campak.',
+          'Pemberian ASI eksklusif selama 6 bulan dan pemenuhan nutrisi bergizi seimbang untuk memperkuat imunitas saluran napas.',
+          'Menjauhkan anak dari paparan asap rokok (perokok pasif), polusi udara dalam ruangan, serta asap pembakaran.',
+          'Menjaga ventilasi udara rumah tetap baik dan membiasakan etika batuk serta cuci tangan.'
+        ],
+        treatment: [
+          'Pemeriksaan klinis dokter untuk menilai frekuensi napas, saturasi oksigen, dan derajat keparahan pneumonia.',
+          'Pemberian antibiotik lini pertama (seperti amoksisilin oral pada pneumonia ringan-sedang atau antibiotik parenteral pada rawat inap) sesuai indikasi etiologi bakteri dan dosis berat badan anak.',
+          'Terapi oksigen pada anak dengan hipoksemia (saturasi oksigen <92%), pemenuhan kebutuhan cairan, serta antipiretik bila demam.',
+          'Segera merujuk ke rumah sakit apabila ditemukan tarikan dinding dada berat atau tanda bahaya umum.'
+        ],
+        references: [
+          'Kementerian Kesehatan RI. (2022). Pedoman Pengendalian Infeksi Saluran Pernapasan Akut (ISPA) & Pneumonia Balita. Jakarta: Kemenkes RI.',
+          'World Health Organization (WHO). (2019). Revised WHO Classification and Treatment of Childhood Pneumonia at Health Facilities. Geneva: WHO.',
+          'Kliegman, R. M., St. Geme, J. W., Blum, N. J., Shah, S. S., Tasker, R. C., & Wilson, K. M. (2020). Nelson Textbook of Pediatrics (21st ed.). Philadelphia: Elsevier.'
+        ],
+        svg: `
+          <svg viewBox="0 0 280 170" class="w-full h-40 rounded-xl bg-pinky-50" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="52" cy="40" r="22" fill="#EAD5C9" opacity="0.7"/>
+            <circle cx="228" cy="128" r="26" fill="#FBCFE8" opacity="0.7"/>
+            <!-- Trachea -->
+            <rect x="133" y="24" width="14" height="44" rx="6" fill="#F9A8D4" stroke="#4A2C2A" stroke-width="2.5"/>
+            <path d="M133 36 L147 36 M133 46 L147 46 M133 56 L147 56" stroke="#4A2C2A" stroke-width="2"/>
+            <!-- Left & Right Healthy Lungs -->
+            <path d="M134 62 C104 62, 82 92, 86 130 C88 144, 108 146, 126 138 C134 134, 136 116, 136 66 Z" fill="#F472B6" stroke="#4A2C2A" stroke-width="3"/>
+            <path d="M146 62 C176 62, 198 92, 194 130 C192 144, 172 146, 154 138 C146 134, 144 116, 144 66 Z" fill="#F472B6" stroke="#4A2C2A" stroke-width="3"/>
+            <!-- Bronchi Branches -->
+            <path d="M126 84 L106 102 M116 94 L108 118" stroke="#FFF8F5" stroke-width="3" stroke-linecap="round"/>
+            <path d="M154 84 L174 102 M164 94 L172 118" stroke="#FFF8F5" stroke-width="3" stroke-linecap="round"/>
+            <!-- PCV Vaccine Badge -->
+            <rect x="188" y="24" width="72" height="32" rx="14" fill="#4A2C2A"/>
+            <text x="224" y="44" text-anchor="middle" fill="#FBCFE8" font-family="Fredoka, sans-serif" font-weight="700" font-size="12">Vaksin PCV</text>
+          </svg>
+        `
+      },
+      {
+        id: 'campak',
+        name: 'Campak (Morbili / Rubeola) pada Anak',
+        category: 'Infeksi Virus',
+        badgeColor: 'bg-choco-100 text-choco-900 border-choco-300',
+        shortDesc: 'Infeksi virus paramyxovirus yang sangat menular dengan gejala khas demam tinggi, 3C (batuk, pilek, mata merah), dan ruam kulit.',
+        description: 'Campak (Morbili atau Rubeola) adalah penyakit infeksi virus akut yang sangat menular akibat virus Morbili dari famili Paramyxoviridae melalui droplet saluran napas maupun udara. Pada anak yang belum diimunisasi atau mengalami malnutrisi, campak berisiko menimbulkan komplikasi serius seperti pneumonia, diare berat, otitis media, hingga ensefalitis.',
+        symptoms: [
+          'Fase prodromal (3–5 hari): demam tinggi meningkat bertahap disertai gejala 3C, yaitu Cough (batuk), Coryza (pilek), dan Conjunctivitis (mata merah serta berair).',
+          'Bercak Koplik: bintik putih keabuan dengan dasar kemerahan pada mukosa pipi bagian dalam sebelum ruam kulit muncul.',
+          'Fase eksantema: ruam makulopapular kemerahan muncul pertama kali di belakang telinga dan batas rambut wajah, lalu menyebar ke leher, badan, hingga ekstremitas.',
+          'Tanda bahaya komplikasi (Red Flags): napas cepat/sesak napas, diare berat disertai tanda dehidrasi, kejang, atau penurunan kesadaran.'
+        ],
+        prevention: [
+          'Pemberian imunisasi Campak-Rubella (MR) sesuai jadwal nasional dan IDAI (usia 9 bulan, dilanjutkan dosis penguat pada usia 18 bulan dan usia sekolah dasar).',
+          'Isolasi anak yang terinfeksi dari anak lain dan ibu hamil selama masa penularan (4 hari sebelum hingga 4 hari sesudah ruam timbul).',
+          'Menjaga pemenuhan gizi seimbang, kebersihan diri, serta etika batuk dan cuci tangan.'
+        ],
+        treatment: [
+          'Terapi suportif berupa pemenuhan kebutuhan cairan, nutrisi bergizi mudah cerna, istirahat cukup, serta pemberian antipiretik parasetamol sesuai berat badan.',
+          'Pemberian suplementasi Vitamin A dosis tinggi sesuai kelompok usia berdasarkan pedoman WHO/Kemenkes RI (100.000 IU untuk usia 6–11 bulan; 200.000 IU untuk usia ≥12 bulan) selama 2 hari berturut-turut untuk mencegah komplikasi mata dan menurunkan mortalitas.',
+          'Segera membawa anak ke fasilitas kesehatan apabila muncul tanda komplikasi sekunder seperti pneumonia atau dehidrasi.'
+        ],
+        references: [
+          'Kementerian Kesehatan RI. (2022). Petunjuk Teknis Surveilans Campak-Rubella dan Tata Laksana Klinis Anak. Jakarta: Kemenkes RI.',
+          'Ikatan Dokter Anak Indonesia (IDAI). (2023). Jadwal Imunisasi Anak Usia 0–18 Tahun Rekomendasi IDAI. Jakarta: Badan Penerbit IDAI.',
+          'World Health Organization (WHO). (2020). Measles Fact Sheet & Clinical Case Management Guide. Geneva: WHO.'
+        ],
+        svg: `
+          <svg viewBox="0 0 280 170" class="w-full h-40 rounded-xl bg-choco-50" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="62" cy="44" r="20" fill="#FCE7F3"/>
+            <circle cx="224" cy="130" r="24" fill="#FBCFE8" opacity="0.6"/>
+            <!-- Cute Child Portrait with Mild Rash & Vitamin A Shield -->
+            <circle cx="118" cy="86" r="34" fill="#FFE0B2" stroke="#4A2C2A" stroke-width="2.8"/>
+            <path d="M85 80 C90 48, 146 48, 151 80 C138 66, 98 66, 85 80 Z" fill="#4A2C2A"/>
+            <circle cx="106" cy="84" r="3" fill="#4A2C2A"/>
+            <circle cx="130" cy="84" r="3" fill="#4A2C2A"/>
+            <path d="M110 98 Q118 104 126 98" stroke="#4A2C2A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <!-- Gentle Rash Dots -->
+            <circle cx="98" cy="94" r="2.5" fill="#EC4899"/>
+            <circle cx="138" cy="93" r="2.5" fill="#EC4899"/>
+            <circle cx="102" cy="102" r="2" fill="#F472B6"/>
+            <circle cx="134" cy="102" r="2" fill="#F472B6"/>
+            <!-- Vitamin A Capsule Badge -->
+            <rect x="172" y="44" width="74" height="34" rx="17" fill="#EC4899" stroke="#4A2C2A" stroke-width="2.5"/>
+            <text x="209" y="65" text-anchor="middle" fill="#FFFFFF" font-family="Fredoka, sans-serif" font-weight="700" font-size="12">Vitamin A</text>
+            <!-- MR Vaccine Badge -->
+            <rect x="172" y="92" width="74" height="34" rx="14" fill="#78350F" stroke="#4A2C2A" stroke-width="2.5"/>
+            <text x="209" y="113" text-anchor="middle" fill="#FCE7F3" font-family="Fredoka, sans-serif" font-weight="700" font-size="12">Imunisasi MR</text>
+          </svg>
+        `
+      }
+    ];
+
+    // =========================================================
+    // 2. DATA BUKU CERITA BERGAMBAR (6 HALAMAN INTERAKTIF)
+    // =========================================================
+    const storyPages = [
+      {
+        chapter: 'Halaman 1 dari 6 • Awal Petualangan',
+        badge: 'Bab 1 • Bermain di Taman',
+        title: 'Sore Ceria Raka & Choco di Taman',
+        text: 'Sore hari yang sejuk, Raka dan sahabat boneka beruang cokelatnya, Choco, asyik bermain bola di taman rumah. Karena terburu-buru ingin mencetak gol, Raka lupa memakai baju lengan panjang dan losion anti-nyamuk.',
+        doctorTip: 'Nyamuk Aedes aegypti paling aktif menggigit pada pagi hari (pukul 08.00–10.00) dan sore hari (pukul 15.00–17.00). Lindungi anak dengan pakaian tertutup atau losion anti-nyamuk ramah anak saat bermain di luar rumah.',
+        svg: `
+          <svg viewBox="0 0 340 240" class="w-full h-60" xmlns="http://www.w3.org/2000/svg">
+            <rect width="340" height="240" rx="20" fill="#FFF8F5"/>
+            <circle cx="285" cy="48" r="24" fill="#FDE68A"/>
+            <rect x="0" y="176" width="340" height="64" rx="12" fill="#FBCFE8"/>
+            <!-- Child Raka -->
+            <circle cx="122" cy="108" r="28" fill="#FFE0B2" stroke="#4A2C2A" stroke-width="3"/>
+            <path d="M94 102 C98 74, 146 74, 150 102 C138 88, 106 88, 94 102 Z" fill="#4A2C2A"/>
+            <circle cx="112" cy="107" r="3" fill="#4A2C2A"/>
+            <circle cx="132" cy="107" r="3" fill="#4A2C2A"/>
+            <path d="M114 118 Q122 125 130 118" stroke="#4A2C2A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <rect x="98" y="136" width="48" height="44" rx="14" fill="#F472B6" stroke="#4A2C2A" stroke-width="3"/>
+            <!-- Choco Bear -->
+            <circle cx="216" cy="122" r="24" fill="#78350F" stroke="#4A2C2A" stroke-width="3"/>
+            <circle cx="198" cy="103" r="9" fill="#78350F" stroke="#4A2C2A" stroke-width="2.5"/>
+            <circle cx="234" cy="103" r="9" fill="#78350F" stroke="#4A2C2A" stroke-width="2.5"/>
+            <ellipse cx="216" cy="128" rx="10" ry="7" fill="#FFF8F5"/>
+            <circle cx="216" cy="125" r="3" fill="#4A2C2A"/>
+            <circle cx="208" cy="118" r="2.5" fill="#4A2C2A"/>
+            <circle cx="224" cy="118" r="2.5" fill="#4A2C2A"/>
+            <rect x="196" y="146" width="40" height="34" rx="12" fill="#8D5B4C" stroke="#4A2C2A" stroke-width="3"/>
+            <!-- Pink Ball -->
+            <circle cx="170" cy="176" r="15" fill="#EC4899" stroke="#4A2C2A" stroke-width="2.5"/>
+          </svg>
+        `
+      },
+      {
+        chapter: 'Halaman 2 dari 6 • Sarang Tersembunyi',
+        badge: 'Bab 2 • Nyamuk Loreng Nakal',
+        title: 'Genangan Air di Pot Bunga Lama',
+        text: 'Di sudut halaman, ternyata ada kaleng bekas dan tatakan pot bunga berisi air hujan yang menggenang. Di sanalah Nyamuk Loreng Nakal bertelur dan terbang mencari mangsa hingga menggigit lengan Raka!',
+        doctorTip: 'Nyamuk Aedes aegypti menyukai air jernih yang tergenang di wadah buatan seperti vas bunga, tempat minum burung, talang air, dan barang bekas di sekitar rumah.',
+        svg: `
+          <svg viewBox="0 0 340 240" class="w-full h-60" xmlns="http://www.w3.org/2000/svg">
+            <rect width="340" height="240" rx="20" fill="#FCE7F3"/>
+            <rect x="0" y="182" width="340" height="58" rx="12" fill="#EAD5C9"/>
+            <!-- Flower Pot with Stagnant Water -->
+            <polygon points="82,126 148,126 138,184 92,184" fill="#78350F" stroke="#4A2C2A" stroke-width="3"/>
+            <ellipse cx="115" cy="126" rx="33" ry="9" fill="#93C5FD" stroke="#4A2C2A" stroke-width="2.5"/>
+            <!-- Striped Mosquito -->
+            <ellipse cx="220" cy="96" rx="26" ry="11" fill="#4A2C2A"/>
+            <path d="M208 86 L208 106 M218 85 L218 107 M228 86 L228 106" stroke="#FFFFFF" stroke-width="2.5"/>
+            <circle cx="190" cy="94" r="9" fill="#78350F" stroke="#4A2C2A" stroke-width="2"/>
+            <ellipse cx="222" cy="74" rx="18" ry="8" transform="rotate(-15 222 74)" fill="#FFFFFF" stroke="#4A2C2A" stroke-width="2"/>
+            <path d="M206 106 L194 126 M220 107 L220 128 M234 106 L246 126" stroke="#4A2C2A" stroke-width="2.2"/>
+            <rect x="176" y="142" width="124" height="28" rx="12" fill="#EC4899" stroke="#4A2C2A" stroke-width="2"/>
+            <text x="238" y="160" text-anchor="middle" fill="#FFFFFF" font-family="Fredoka, sans-serif" font-weight="700" font-size="12">Waspada Jentik!</text>
+          </svg>
+        `
+      },
+      {
+        chapter: 'Halaman 3 dari 6 • Mengenali Gejala',
+        badge: 'Bab 3 • Demam Tinggi Mendadak',
+        title: 'Raka Demam dan Badan Terasa Pegal',
+        text: 'Beberapa hari kemudian, Raka tiba-tiba demam tinggi, kepalanya pusing, dan badannya terasa lemas. Choco segera memanggil Ayah dan Ibu untuk mengukur suhu tubuh Raka dengan termometer.',
+        doctorTip: 'Demam tinggi mendadak yang berlangsung 2–7 hari tanpa penyebab infeksi saluran napas yang jelas perlu diwaspadai sebagai gejala awal infeksi dengue.',
+        svg: `
+          <svg viewBox="0 0 340 240" class="w-full h-60" xmlns="http://www.w3.org/2000/svg">
+            <rect width="340" height="240" rx="20" fill="#FFF8F5"/>
+            <!-- Cozy Pink Bed -->
+            <rect x="44" y="136" width="212" height="58" rx="16" fill="#F9A8D4" stroke="#4A2C2A" stroke-width="3"/>
+            <rect x="52" y="112" width="54" height="28" rx="10" fill="#FFFFFF" stroke="#4A2C2A" stroke-width="2.5"/>
+            <!-- Resting Raka -->
+            <circle cx="94" cy="116" r="24" fill="#FFE0B2" stroke="#4A2C2A" stroke-width="3"/>
+            <path d="M70 110 C74 86, 114 86, 118 110 Z" fill="#4A2C2A"/>
+            <path d="M84 114 L90 116 M98 116 L104 114" stroke="#4A2C2A" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="82" cy="122" r="4" fill="#EC4899" opacity="0.8"/>
+            <circle cx="106" cy="122" r="4" fill="#EC4899" opacity="0.8"/>
+            <!-- Thermometer -->
+            <rect x="274" y="46" width="22" height="106" rx="11" fill="#FFFFFF" stroke="#4A2C2A" stroke-width="3"/>
+            <circle cx="285" cy="144" r="15" fill="#EC4899" stroke="#4A2C2A" stroke-width="3"/>
+            <rect x="281" y="68" width="8" height="72" rx="4" fill="#EC4899"/>
+          </svg>
+        `
+      },
+      {
+        chapter: 'Halaman 4 dari 6 • Pemeriksaan Medis',
+        badge: 'Bab 4 • Berkunjung ke Dokter',
+        title: 'Pemeriksaan Ramah oleh Dokter Spesialis Anak',
+        text: 'Ayah dan Ibu sigap membawa Raka ke klinik untuk diperiksa oleh Dokter Spesialis Anak. Dokter memeriksa suhu tubuh, tekanan darah, dan menyarankan pemeriksaan darah agar Raka mendapat penanganan yang tepat.',
+        doctorTip: 'Jangan memberikan obat penurun panas golongan aspirin atau ibuprofen tanpa anjuran dokter. Gunakan parasetamol sesuai dosis berat badan dan segera periksakan anak ke dokter.',
+        svg: `
+          <svg viewBox="0 0 340 240" class="w-full h-60" xmlns="http://www.w3.org/2000/svg">
+            <rect width="340" height="240" rx="20" fill="#FCE7F3"/>
+            <!-- Friendly Pediatrician -->
+            <circle cx="118" cy="96" r="30" fill="#FFE0B2" stroke="#4A2C2A" stroke-width="3"/>
+            <path d="M88 92 C92 60, 144 60, 148 92 C136 78, 100 78, 88 92 Z" fill="#4A2C2A"/>
+            <circle cx="108" cy="95" r="3" fill="#4A2C2A"/>
+            <circle cx="128" cy="95" r="3" fill="#4A2C2A"/>
+            <path d="M110 107 Q118 114 126 107" stroke="#4A2C2A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M82 186 C82 138, 154 138, 154 186 Z" fill="#FFFFFF" stroke="#4A2C2A" stroke-width="3"/>
+            <path d="M104 138 Q118 164 132 138" stroke="#EC4899" stroke-width="3.5" fill="none"/>
+            <!-- Medical Clipboard -->
+            <rect x="196" y="68" width="90" height="114" rx="16" fill="#FFFFFF" stroke="#4A2C2A" stroke-width="3"/>
+            <rect x="222" y="58" width="38" height="18" rx="6" fill="#78350F" stroke="#4A2C2A" stroke-width="2.5"/>
+            <rect x="236" y="88" width="10" height="28" rx="3" fill="#EC4899"/>
+            <rect x="227" y="97" width="28" height="10" rx="3" fill="#EC4899"/>
+            <line x1="214" y1="134" x2="268" y2="134" stroke="#4A2C2A" stroke-width="3" stroke-linecap="round"/>
+            <line x1="214" y1="150" x2="256" y2="150" stroke="#F472B6" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        `
+      },
+      {
+        chapter: 'Halaman 5 dari 6 • Pemulihan & Hidrasi',
+        badge: 'Bab 5 • Minum & Istirahat Cukup',
+        title: 'Raka Rajin Minum Air Putih & Jus Segar',
+        text: 'Selama masa pemulihan di rumah, Raka mematuhi nasihat dokter untuk beristirahat total dan rajin minum air putih, oralit, serta jus jambu yang disiapkan Ibu. Perlahan demam Raka pun turun dan tubuhnya kembali bugar!',
+        doctorTip: 'Pemenuhan cairan yang adekuat adalah kunci utama perawatan pasien DBD. Pantau frekuensi buang air kecil anak (minimal setiap 4–6 jam) serta waspadai tanda bahaya seperti muntah terus atau nyeri perut.',
+        svg: `
+          <svg viewBox="0 0 340 240" class="w-full h-60" xmlns="http://www.w3.org/2000/svg">
+            <rect width="340" height="240" rx="20" fill="#FFF8F5"/>
+            <!-- Pitcher & Glass of Hydration -->
+            <rect x="86" y="68" width="76" height="114" rx="18" fill="#FFFFFF" stroke="#4A2C2A" stroke-width="3"/>
+            <rect x="92" y="106" width="64" height="70" rx="12" fill="#93C5FD" opacity="0.85"/>
+            <path d="M162 94 C184 94, 184 146, 162 146" stroke="#4A2C2A" stroke-width="4" fill="none"/>
+            <!-- Pink Guava Juice Glass -->
+            <polygon points="198,108 250,108 242,182 206,182" fill="#F472B6" stroke="#4A2C2A" stroke-width="3"/>
+            <path d="M236 82 L222 144" stroke="#78350F" stroke-width="5" stroke-linecap="round"/>
+            <!-- Sparkles -->
+            <circle cx="64" cy="76" r="6" fill="#F9A8D4"/>
+            <circle cx="278" cy="84" r="8" fill="#FBCFE8"/>
+          </svg>
+        `
+      },
+      {
+        chapter: 'Halaman 6 dari 6 • Aksi Bersama Keluarga',
+        badge: 'Bab 6 • Pasukan 3M Plus',
+        title: 'Rumah Bersih Bebas Sarang Nyamuk!',
+        text: 'Setelah sembuh, Raka bersama Ayah, Ibu, dan Choco membentuk "Pasukan 3M Plus"! Mereka menguras bak mandi, menutup rapat tempat air, dan mendaur ulang barang bekas sehingga Nyamuk Loreng Nakal tak berani kembali.',
+        doctorTip: 'Pencegahan DBD paling efektif dimulai dari kebersihan lingkungan rumah sendiri melalui gerakan 3M Plus secara rutin setiap pekan oleh seluruh anggota keluarga.',
+        svg: `
+          <svg viewBox="0 0 340 240" class="w-full h-60" xmlns="http://www.w3.org/2000/svg">
+            <rect width="340" height="240" rx="20" fill="#FCE7F3"/>
+            <!-- Clean Happy House -->
+            <polygon points="170,38 76,104 264,104" fill="#78350F" stroke="#4A2C2A" stroke-width="3" stroke-linejoin="round"/>
+            <rect x="96" y="104" width="148" height="92" rx="12" fill="#FFF8F5" stroke="#4A2C2A" stroke-width="3"/>
+            <rect x="152" y="138" width="36" height="58" rx="8" fill="#F472B6" stroke="#4A2C2A" stroke-width="2.5"/>
+            <rect x="112" y="124" width="26" height="26" rx="6" fill="#FBCFE8" stroke="#4A2C2A" stroke-width="2.5"/>
+            <rect x="202" y="124" width="26" height="26" rx="6" fill="#FBCFE8" stroke="#4A2C2A" stroke-width="2.5"/>
+            <!-- 3M Plus Victory Badge -->
+            <rect x="108" y="198" width="124" height="28" rx="14" fill="#4A2C2A"/>
+            <text x="170" y="216" text-anchor="middle" fill="#FBCFE8" font-family="Fredoka, sans-serif" font-weight="700" font-size="12">Bebas Jentik 3M Plus</text>
+          </svg>
+        `
+      }
+    ];
+
+    // =========================================================
+    // 3. DATA DAFTAR PUSTAKA TERSTRUKTUR
+    // =========================================================
+    const bibliographyData = [
+      'Kementerian Kesehatan Republik Indonesia. (2021). <em>Pedoman Nasional Pelayanan Kedokteran (PNPK) Tata Laksana Infeksi Dengue Anak dan Remaja</em>. Jakarta: Kementerian Kesehatan RI.',
+      'Kementerian Kesehatan Republik Indonesia. (2020). <em>Buku Saku Petugas Kesehatan: Lintas Diare (Lima Langkah Tuntaskan Diare)</em>. Jakarta: Direktorat Jenderal Pencegahan dan Pengendalian Penyakit.',
+      'Kementerian Kesehatan Republik Indonesia. (2022). <em>Pedoman Pengendalian Infeksi Saluran Pernapasan Akut (ISPA) dan Pneumonia Balita</em>. Jakarta: Kementerian Kesehatan RI.',
+      'Kementerian Kesehatan Republik Indonesia. (2022). <em>Petunjuk Teknis Surveilans Campak-Rubella dan Tata Laksana Klinis Anak</em>. Jakarta: Kementerian Kesehatan RI.',
+      'Ikatan Dokter Anak Indonesia (IDAI). (2020). <em>Pedoman Pelayanan Medis Ikatan Dokter Anak Indonesia</em>. Jakarta: Badan Penerbit IDAI.',
+      'Ikatan Dokter Anak Indonesia (IDAI). (2023). <em>Jadwal Imunisasi Anak Usia 0–18 Tahun Rekomendasi Ikatan Dokter Anak Indonesia</em>. Jakarta: Badan Penerbit IDAI.',
+      'World Health Organization (WHO). (2019). <em>Dengue Guidelines for Diagnosis, Treatment, Prevention and Control</em>. Geneva: World Health Organization.',
+      'World Health Organization (WHO). (2019). <em>Revised WHO Classification and Treatment of Childhood Pneumonia at Health Facilities</em>. Geneva: World Health Organization.',
+      'Kliegman, R. M., St. Geme, J. W., Blum, N. J., Shah, S. S., Tasker, R. C., & Wilson, K. M. (2020). <em>Nelson Textbook of Pediatrics</em> (21st ed.). Philadelphia: Elsevier.'
+    ];
+
+    // =========================================================
+    // 4. DATA KAJIAN KRITIS FILSAFAT ILMU KEDOKTERAN
+    // =========================================================
+    const philosophyData = {
+      ontologi: {
+        title: 'Dimensi Ontologis: Hakikat Anak & Ekosistem Pelayanan Kesehatan',
+        icon: 'fa-seedling',
+        points: [
+          '<strong>Anak sebagai Subjek Manusia dalam Fase Fundamental Pertumbuhan:</strong> Secara ontologis, fase anak merupakan fondasi determinan bagi kualitas pertumbuhan biologis, perkembangan kognitif, serta kematangan psikososial manusia sepanjang siklus kehidupan. Pemilihan spesialisasi <em>Dokter Spesialis Anak (Sp.A)</em> berakar pada kesadaran bahwa intervensi medis pada masa anak menentukan derajat kesehatan generasi mendatang.',
+          '<strong>Klinik Layanan Kesehatan sebagai Ekosistem Kesehatan Masyarakat:</strong> Pengembangan klinik dipahami bukan sekadar sebagai entitas fisik, melainkan sebagai ruang pengabdian yang mendekatkan pelayanan promotif, preventif, dan kuratif yang ramah anak dan keluarga kepada masyarakat.',
+          '<strong>Unit Usaha Penunjang sebagai Instrumen Kemandirian Berkelanjutan:</strong> Pengembangan unit usaha sampingan diposisikan sebagai penopang kemandirian finansial dan inovasi literasi kesehatan agar praktik profesi kedokteran dapat dijalankan secara bermartabat dan berkelanjutan.'
+        ]
+      },
+      epistemologi: {
+        title: 'Dimensi Epistemologis: Evidence-Based Medicine & Tata Kelola Terukur',
+        icon: 'fa-microscope',
+        points: [
+          '<strong>Penerapan Evidence-Based Medicine (EBM) & Penalaran Spesifik Usia:</strong> Praktik kedokteran anak menuntut metodologi ilmiah yang sahih dan penalaran diagnostik yang cermat sesuai tahapan usia tumbuh kembang, disertai komunikasi terapeutik yang akurat bersama orang tua sebagai mitra perawatan.',
+          '<strong>Evaluasi Manajerial Klinik Berbasis Data Objektif:</strong> Pengembangan tata kelola klinik layanan kesehatan dilakukan melalui pendekatan manajerial yang rasional, audit mutu klinis, standarisasi prosedur operasional, serta pemanfaatan sistem informasi kesehatan untuk menjamin keselamatan pasien.',
+          '<strong>Akuntabilitas Tata Kelola Kewirausahaan:</strong> Pengelolaan unit usaha sampingan diterapkan secara sistematis dan terpisah dari pengambilan keputusan klinis, sehingga objektivitas ilmiah dan konsentrasi akademik selama menempuh pendidikan spesialis tetap terjaga.'
+        ]
+      },
+      aksiologi: {
+        title: 'Dimensi Aksiologis & Etika Profesi: Bioetika dan Kemaslahatan Publik',
+        icon: 'fa-scale-balanced',
+        points: [
+          '<strong>Perlindungan Kelompok Rentan & Prinsip Bioetika Kedokteran:</strong> Anak merupakan kelompok populasi yang memerlukan perlindungan khusus. Seluruh perencanaan karier berlandaskan prinsip bioetika <em>beneficence</em> (mengutamakan kebaikan pasien), <em>non-maleficence</em> (mencegah bahaya), <em>autonomy</em>, dan <em>justice</em> (keadilan akses layanan).',
+          '<strong>Komitmen Altruisme Medis & Batas Tegas Komersialisasi:</strong> Pengembangan klinik dan unit usaha sampingan dijalankan dengan integritas moral yang tinggi guna mencegah konflik kepentingan (<em>conflict of interest</em>) antara pengabdian medis dan aktivitas komersial.',
+          '<strong>Implementasi Nilai Rahmatan lil ‘Alamin (Karakter Lulusan UNUSA):</strong> Sinergi keahlian klinis pediatri, penguatan layanan klinik, dan kemandirian usaha diarahkan untuk menghadirkan kemaslahatan sosial yang luas serta meningkatkan derajat kesehatan anak Indonesia.'
+        ]
+      }
+    };
+
+    // =========================================================
+    // 5. STATE & RENDER FUNCTIONS
+    // =========================================================
+    let currentCategory = 'Semua';
+    let currentStoryIndex = 0;
+
+    function renderDiseases() {
+      const grid = document.getElementById('disease-grid');
+      const emptyState = document.getElementById('empty-disease-state');
+      const query = document.getElementById('search-disease').value.toLowerCase().trim();
+
+      const filtered = diseasesData.filter(d => {
+        const matchCat = currentCategory === 'Semua' || d.category === currentCategory;
+        const matchQuery =
+          d.name.toLowerCase().includes(query) ||
+          d.shortDesc.toLowerCase().includes(query) ||
+          d.category.toLowerCase().includes(query);
+        return matchCat && matchQuery;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered.map(disease => `
+        <article onclick="openDiseaseModal('${disease.id}')" class="bg-white rounded-3xl p-5 sm:p-6 card-choco cursor-pointer flex flex-col justify-between group">
+          <div>
+            <div class="mb-4 overflow-hidden rounded-2xl border-2 border-choco-900">
+              ${disease.svg}
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+              <span class="text-xs font-bold px-3 py-1 rounded-full border ${disease.badgeColor}">
+                ${disease.category}
+              </span>
+              <span class="text-xs font-semibold text-choco-700">
+                <i class="fa-solid fa-file-medical text-pinky-500 mr-1"></i>7 Poin Lengkap
+              </span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-choco-900 group-hover:text-pinky-600 transition-colors mb-2">
+              ${disease.name}
+            </h3>
+            <p class="text-sm text-choco-800 leading-relaxed mb-4">
+              ${disease.shortDesc}
+            </p>
+          </div>
+
+          <div class="pt-3 border-t border-choco-100 flex items-center justify-between">
+            <span class="text-xs font-semibold text-choco-700">Gejala • Pencegahan • Terapi • Referensi</span>
+            <button type="button" onclick="event.stopPropagation(); openDiseaseModal('${disease.id}')" class="btn-choco bg-pinky-300 group-hover:bg-pinky-400 text-choco-900 font-display font-semibold text-xs px-3.5 py-2 rounded-xl inline-flex items-center gap-1.5 cursor-pointer">
+              <span>Lihat Detail Lengkap</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function setCategory(category, btnEl) {
+      currentCategory = category;
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        btn.classList.remove('bg-choco-900', 'text-pinky-100');
+        btn.classList.add('bg-white', 'text-choco-900');
+      });
+      btnEl.classList.remove('bg-white', 'text-choco-900');
+      btnEl.classList.add('bg-choco-900', 'text-pinky-100');
+      renderDiseases();
+    }
+
+    function filterDiseases() {
+      renderDiseases();
+    }
+
+    function openDiseaseModal(id) {
+      const disease = diseasesData.find(d => d.id === id);
+      if (!disease) return;
+
+      document.getElementById('modal-disease-cat').innerText = disease.category;
+      document.getElementById('modal-disease-title').innerText = disease.name;
+
+      const body = document.getElementById('modal-disease-body');
+      body.innerHTML = `
+        <div class="rounded-2xl border-2 border-choco-900 overflow-hidden bg-white p-2">
+          ${disease.svg}
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 border-2 border-choco-200">
+          <h4 class="font-display font-bold text-base text-pinky-600 mb-1.5">
+            <i class="fa-solid fa-circle-info mr-1.5"></i>1. Deskripsi Penyakit
+          </h4>
+          <p class="leading-relaxed text-sm">${disease.description}</p>
+        </div>
+
+        <div class="bg-pinky-50 rounded-2xl p-4 border-2 border-pinky-200">
+          <h4 class="font-display font-bold text-base text-choco-900 mb-2">
+            <i class="fa-solid fa-triangle-exclamation text-pinky-600 mr-1.5"></i>2. Gejala Klinis & Tanda Bahaya (Red Flags)
+          </h4>
+          <ul class="list-disc list-inside space-y-1.5 text-sm leading-relaxed">
+            ${disease.symptoms.map(s => `<li>${s}</li>`).join('')}
+          </ul>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-white rounded-2xl p-4 border-2 border-choco-200">
+            <h4 class="font-display font-bold text-base text-choco-900 mb-2">
+              <i class="fa-solid fa-shield-virus text-pinky-500 mr-1.5"></i>3. Cara Mencegah Penyakit
+            </h4>
+            <ul class="list-disc list-inside space-y-1.5 text-sm leading-relaxed">
+              ${disease.prevention.map(p => `<li>${p}</li>`).join('')}
+            </ul>
+          </div>
+
+          <div class="bg-white rounded-2xl p-4 border-2 border-choco-200">
+            <h4 class="font-display font-bold text-base text-choco-900 mb-2">
+              <i class="fa-solid fa-kit-medical text-pinky-500 mr-1.5"></i>4. Cara Mengobati (Tata Laksana Medis)
+            </h4>
+            <ul class="list-disc list-inside space-y-1.5 text-sm leading-relaxed">
+              ${disease.treatment.map(t => `<li>${t}</li>`).join('')}
+            </ul>
+          </div>
+        </div>
+
+        <div class="bg-choco-100 rounded-2xl p-4 border-2 border-choco-300">
+          <h4 class="font-display font-bold text-base text-choco-900 mb-2">
+            <i class="fa-solid fa-book-bookmark text-choco-800 mr-1.5"></i>5. Sumber / Referensi Spesifik
+          </h4>
+          <ol class="list-decimal list-inside space-y-1 text-xs sm:text-sm leading-relaxed">
+            ${disease.references.map(r => `<li>${r}</li>`).join('')}
+          </ol>
+        </div>
+      `;
+
+      const modal = document.getElementById('disease-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDiseaseModal() {
+      const modal = document.getElementById('disease-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Storybook Flipbook Functions
+    function renderStoryPage() {
+      const page = storyPages[currentStoryIndex];
+      const spread = document.getElementById('story-spread');
+
+      // Re-trigger gentle transition animation
+      spread.classList.remove('page-fade');
+      void spread.offsetWidth;
+      spread.classList.add('page-fade');
+
+      document.getElementById('story-chapter-label').innerText = page.chapter;
+      document.getElementById('story-badge').innerText = page.badge;
+      document.getElementById('story-title').innerText = page.title;
+      document.getElementById('story-text').innerText = page.text;
+      document.getElementById('story-doctor-tip').innerText = page.doctorTip;
+      document.getElementById('story-illustration').innerHTML = page.svg;
+      document.getElementById('story-progress-text').innerText = `${currentStoryIndex + 1} / ${storyPages.length} Halaman`;
+
+      // Update Dots
+      const dotsContainer = document.getElementById('story-dots');
+      dotsContainer.innerHTML = storyPages.map((_, idx) => `
+        <button
+          type="button"
+          onclick="goToStoryPage(${idx})"
+          aria-label="Buka halaman cerita ${idx + 1}"
+          class="h-3 rounded-full transition-all cursor-pointer border border-choco-900 ${
+            idx === currentStoryIndex ? 'w-7 bg-pinky-500' : 'w-3 bg-pinky-200 hover:bg-pinky-300'
+          }"
+        ></button>
+      `).join('');
+
+      // Prev / Next button states
+      document.getElementById('btn-prev-story').disabled = currentStoryIndex === 0;
+      const nextBtn = document.getElementById('btn-next-story');
+      if (currentStoryIndex === storyPages.length - 1) {
+        nextBtn.innerHTML = `<span>Ulangi dari Halaman 1</span><i class="fa-solid fa-rotate-left"></i>`;
+      } else {
+        nextBtn.innerHTML = `<span>Halaman Selanjutnya</span><i class="fa-solid fa-arrow-right"></i>`;
+      }
+    }
+
+    function changeStoryPage(delta) {
+      if (delta === 1 && currentStoryIndex === storyPages.length - 1) {
+        currentStoryIndex = 0;
+      } else {
+        const nextIdx = currentStoryIndex + delta;
+        if (nextIdx >= 0 && nextIdx < storyPages.length) {
+          currentStoryIndex = nextIdx;
+        }
+      }
+      renderStoryPage();
+    }
+
+    function goToStoryPage(index) {
+      currentStoryIndex = index;
+      renderStoryPage();
+    }
+
+    // Bibliography Render & Copy
+    function renderBibliography() {
+      const list = document.getElementById('bibliography-list');
+      list.innerHTML = bibliographyData.map((item, idx) => `
+        <li class="flex items-start gap-3 p-3.5 rounded-2xl bg-choco-50 border border-choco-200 text-xs sm:text-sm text-choco-900 leading-relaxed">
+          <span class="w-6 h-6 rounded-lg bg-pinky-300 text-choco-900 font-display font-bold text-xs flex items-center justify-center border border-choco-900 shrink-0 mt-0.5">
+            ${idx + 1}
+          </span>
+          <span>${item}</span>
+        </li>
+      `).join('');
+    }
+
+    function copyAllReferences() {
+      const plainRefs = bibliographyData
+        .map((item, idx) => `${idx + 1}. ${item.replace(/<[^>]*>/g, '')}`)
+        .join('\n');
+      copyTextFallback(plainRefs, 'Daftar pustaka berhasil disalin ke clipboard!');
+    }
+
+    // Philosophy Critical Analysis Tabs
+    function selectPhilosophyTab(key, btnEl) {
+      document.querySelectorAll('.phil-tab').forEach(btn => {
+        btn.classList.remove('bg-choco-900', 'text-pinky-100');
+        btn.classList.add('bg-pinky-100', 'text-choco-900');
+      });
+      btnEl.classList.remove('bg-pinky-100', 'text-choco-900');
+      btnEl.classList.add('bg-choco-900', 'text-pinky-100');
+
+      const data = philosophyData[key];
+      const container = document.getElementById('philosophy-content');
+      container.classList.remove('page-fade');
+      void container.offsetWidth;
+      container.classList.add('page-fade');
+
+      container.innerHTML = `
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-10 h-10 rounded-2xl bg-pinky-400 text-white flex items-center justify-center text-lg border-2 border-choco-900 shrink-0">
+            <i class="fa-solid ${data.icon}"></i>
+          </span>
+          <h4 class="font-display font-bold text-lg sm:text-xl text-choco-900">
+            ${data.title}
+          </h4>
+        </div>
+        <ul class="space-y-3 text-xs sm:text-sm text-choco-900 leading-relaxed">
+          ${data.points.map(pt => `
+            <li class="bg-white/90 rounded-2xl p-3.5 border border-choco-200 flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-pinky-500 mt-1 shrink-0"></i>
+              <span>${pt}</span>
+            </li>
+          `).join('')}
+        </ul>
+      `;
+    }
+
+    // Optional Logo Upload Handler
+    function triggerLogoUpload() {
+      document.getElementById('logo-file-input').click();
+    }
+
+    function handleLogoUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const imgTag = `<img src="${e.target.result}" alt="Logo Universitas Nahdlatul Ulama Surabaya (UNUSA)" class="w-full h-full object-contain" />`;
+        ['nav-logo-box', 'hero-logo-box', 'footer-logo-box'].forEach(boxId => {
+          const box = document.getElementById(boxId);
+          if (box) box.innerHTML = imgTag;
+        });
+        showToast('Logo UNUSA berhasil diperbarui!');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // Biodata Edit & Persistence
+    function focusBiodataEdit() {
+      const namaEl = document.getElementById('bio-nama');
+      namaEl.focus();
+      showToast('Silakan ketik Nama dan NIM Anda langsung pada kolom biodata.');
+    }
+
+    function saveBiodata(notify = false) {
+      const nama = document.getElementById('bio-nama').innerText.trim();
+      const nim = document.getElementById('bio-nim').innerText.trim();
+      const fakultas = document.getElementById('bio-fakultas').innerText.trim();
+      try {
+        localStorage.setItem('unusa_uab_nama', nama);
+        localStorage.setItem('unusa_uab_nim', nim);
+        localStorage.setItem('unusa_uab_fakultas', fakultas);
+      } catch (e) {}
+      if (notify) {
+        showToast('Biodata penulis berhasil disimpan!');
+      }
+    }
+
+    function loadBiodata() {
+      try {
+        const nama = localStorage.getItem('unusa_uab_nama');
+        const nim = localStorage.getItem('unusa_uab_nim');
+        const fakultas = localStorage.getItem('unusa_uab_fakultas');
+        if (nama) document.getElementById('bio-nama').innerText = nama;
+        if (nim) document.getElementById('bio-nim').innerText = nim;
+        if (fakultas) document.getElementById('bio-fakultas').innerText = fakultas;
+      } catch (e) {}
+    }
+
+    // Embed Modal & Full HTML Copy
+    function openEmbedModal() {
+      const modal = document.getElementById('embed-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeEmbedModal() {
+      const modal = document.getElementById('embed-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function copyFullWebsiteHTML() {
+      const fullHTML = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      copyTextFallback(fullHTML, 'Kode HTML lengkap berhasil disalin! Siap ditempel ke Google Sites.');
+      closeEmbedModal();
+    }
+
+    function copyTextFallback(text, successMsg) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (err) {
+        showToast('Gagal menyalin otomatis. Silakan salin manual dari editor.');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // Toast Helper
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').innerText = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3200);
+    }
+
+    // Close modals on Escape key or backdrop click
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        closeDiseaseModal();
+        closeEmbedModal();
+      }
+    });
+
+    document.getElementById('disease-modal').addEventListener('click', e => {
+      if (e.target.id === 'disease-modal') closeDiseaseModal();
+    });
+
+    document.getElementById('embed-modal').addEventListener('click', e => {
+      if (e.target.id === 'embed-modal') closeEmbedModal();
+    });
+
+    // Initialize Page
+    window.addEventListener('DOMContentLoaded', () => {
+      renderDiseases();
+      renderStoryPage();
+      renderBibliography();
+      const firstPhilTab = document.querySelector('.phil-tab');
+      if (firstPhilTab) selectPhilosophyTab('ontologi', firstPhilTab);
+      loadBiodata();
+    });
+  </script>
+
+</body></html>
